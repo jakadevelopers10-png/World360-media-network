@@ -8,20 +8,420 @@
     "timestamp": 1798212985.0
   },
   {
-    "title": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
+    "title": "Taylor honoured with Lifetime Achievement award",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 07:30:49 GMT",
+    "timestamp": 1796887849.0
+  },
+  {
+    "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+    "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+    "category": "Africa",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 07:27:46 GMT",
+    "timestamp": 1796887666.0
+  },
+  {
+    "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 07:01:05 GMT",
+    "timestamp": 1796886065.0
+  },
+  {
+    "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 06:56:12 GMT",
+    "timestamp": 1796885772.0
+  },
+  {
+    "title": "Who am I? Plus today's other quizzes",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 06:37:53 GMT",
+    "timestamp": 1796884673.0
+  },
+  {
+    "title": "Can you trim your Christmas food bill?",
+    "url": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 06:19:52 GMT",
+    "timestamp": 1796883592.0
+  },
+  {
+    "title": "Rizwan claims Pakistan police seized his phone in London",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 06:14:18 GMT",
+    "timestamp": 1796883258.0
+  },
+  {
+    "title": "'I don't want to be like Littler' - meet darts' latest teenage prodigy",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 06:10:49 GMT",
+    "timestamp": 1796883049.0
+  },
+  {
+    "title": "Deadly Nigeria attacks prompt fresh appeal for US help",
+    "url": "https://www.bbc.co.uk/news/articles/ck3rgyxz9e3do?at_medium=RSS&at_campaign=rss",
+    "category": "Africa",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 05:43:53 GMT",
+    "timestamp": 1796881433.0
+  },
+  {
+    "title": "Cordina - the hometown hero backed by Joshua",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/c84gn5xrpey6o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 04:16:42 GMT",
+    "timestamp": 1796876202.0
+  },
+  {
+    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 03:59:52 GMT",
+    "timestamp": 1796875192.0
+  },
+  {
+    "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+    "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+    "category": "Technology",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 03:04:24 GMT",
+    "timestamp": 1796871864.0
+  },
+  {
+    "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+    "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 00:30:51 GMT",
+    "timestamp": 1796862651.0
+  },
+  {
+    "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+    "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+    "category": "Africa",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 00:28:17 GMT",
+    "timestamp": 1796862497.0
+  },
+  {
+    "title": "Why this super El Niño is raising new questions about our changing climate",
+    "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 00:27:23 GMT",
+    "timestamp": 1796862443.0
+  },
+  {
+    "title": "What can Germany's far-right AfD do with its new power in the east?",
+    "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 00:26:50 GMT",
+    "timestamp": 1796862410.0
+  },
+  {
+    "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 00:19:27 GMT",
+    "timestamp": 1796861967.0
+  },
+  {
+    "title": "How Liverpool's comeback kings were dethroned",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 00:18:14 GMT",
+    "timestamp": 1796861894.0
+  },
+  {
+    "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+    "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Thu, 10 Dec 2026 00:00:10 GMT",
+    "timestamp": 1796860810.0
+  },
+  {
+    "title": "Hill suspended by NFL for rest of season",
+    "url": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 23:57:31 GMT",
+    "timestamp": 1796860651.0
+  },
+  {
+    "title": "What went wrong for Liverpool late on against Porto?",
+    "url": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 23:42:00 GMT",
+    "timestamp": 1796859720.0
+  },
+  {
+    "title": "ATP Tour to reduce doubles prize money from 2028",
+    "url": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 23:30:45 GMT",
+    "timestamp": 1796859045.0
+  },
+  {
+    "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 23:17:37 GMT",
+    "timestamp": 1796858257.0
+  },
+  {
+    "title": "Has Australia's under-16s social media ban worked, one year on?",
+    "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 23:09:13 GMT",
+    "timestamp": 1796857753.0
+  },
+  {
+    "title": "Can $34,000 buy you a decent job in China? This family thought so",
+    "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 23:05:22 GMT",
+    "timestamp": 1796857522.0
+  },
+  {
+    "title": "'You cannot handle the heat' - Hearn & White clash",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 23:00:53 GMT",
+    "timestamp": 1796857253.0
+  },
+  {
+    "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 22:40:46 GMT",
+    "timestamp": 1796856046.0
+  },
+  {
+    "title": "Liverpool stunned as Porto fight back to win at Anfield",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 22:26:09 GMT",
+    "timestamp": 1796855169.0
+  },
+  {
+    "title": "Beier scores stoppage-time winner as Dortmund beat Inter",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 22:21:31 GMT",
+    "timestamp": 1796854891.0
+  },
+  {
+    "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 22:17:22 GMT",
+    "timestamp": 1796854642.0
+  },
+  {
+    "title": "Hojlund and De Bruyne score as Napoli seal vital win against Brugge",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm1j67klpg04o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 22:08:02 GMT",
+    "timestamp": 1796854082.0
+  },
+  {
+    "title": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 22:05:16 GMT",
+    "timestamp": 1796853916.0
+  },
+  {
+    "title": "Bratislava remain only winless team after defeat to Shakhtar",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 22:03:55 GMT",
+    "timestamp": 1796853835.0
+  },
+  {
+    "title": "'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 21:59:44 GMT",
+    "timestamp": 1796853584.0
+  },
+  {
+    "title": "Barcelona strike late to beat Manchester City",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 21:59:38 GMT",
+    "timestamp": 1796853578.0
+  },
+  {
+    "title": "Villa fall short of impressive win as PSG snatch late draw",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 21:59:35 GMT",
+    "timestamp": 1796853575.0
+  },
+  {
+    "title": "Man Utd hang on for stuttering draw against Leipzig",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 21:59:33 GMT",
+    "timestamp": 1796853573.0
+  },
+  {
+    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 21:41:34 GMT",
+    "timestamp": 1796852494.0
+  },
+  {
+    "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 21:05:59 GMT",
+    "timestamp": 1796850359.0
+  },
+  {
+    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 21:02:37 GMT",
+    "timestamp": 1796850157.0
+  },
+  {
+    "title": "Bai makes history with victory over Wu at Shoot Out",
+    "url": "https://www.bbc.co.uk/sport/snooker/articles/c6205259dgr3o?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 20:58:16 GMT",
+    "timestamp": 1796849896.0
+  },
+  {
+    "title": "Former NBA star Malik Beasley pleads guilty in sports betting case",
+    "url": "https://www.bbc.co.uk/news/articles/cr62p6v783nno?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 20:57:24 GMT",
+    "timestamp": 1796849844.0
+  },
+  {
+    "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 20:30:14 GMT",
+    "timestamp": 1796848214.0
+  },
+  {
+    "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+    "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 19:29:10 GMT",
+    "timestamp": 1796844550.0
+  },
+  {
+    "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+    "category": "World",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 19:25:51 GMT",
+    "timestamp": 1796844351.0
+  },
+  {
+    "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+    "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 19:19:54 GMT",
+    "timestamp": 1796843994.0
+  },
+  {
+    "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+    "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 19:12:42 GMT",
+    "timestamp": 1796843562.0
+  },
+  {
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 19:05:08 GMT",
+    "timestamp": 1796843108.0
+  },
+  {
+    "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+    "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+    "category": "Business",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 17:45:48 GMT",
+    "timestamp": 1796838348.0
+  },
+  {
+    "title": "Fury-Joshua news conference descends into chaos",
+    "url": "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "Wed, 09 Dec 2026 17:41:51 GMT",
+    "timestamp": 1796838111.0
+  },
+  {
+    "title": "Decade of acrimony spills out at chaotic Fury-Joshua news conference",
     "url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
     "category": "Sports",
     "source": "BBC",
-    "published": "Wed, 09 Dec 2026 17:18:01 GMT",
-    "timestamp": 1796836681.0
+    "published": "Wed, 09 Dec 2026 17:40:16 GMT",
+    "timestamp": 1796838016.0
   },
   {
-    "title": "Norwich boss Clement diagnosed with cancer",
+    "title": "Norwich City boss Clement diagnosed with cancer",
     "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
     "category": "Sports",
     "source": "BBC",
-    "published": "Wed, 09 Dec 2026 17:14:35 GMT",
-    "timestamp": 1796836475.0
+    "published": "Wed, 09 Dec 2026 17:37:23 GMT",
+    "timestamp": 1796837843.0
   },
   {
     "title": "One in five women unpaid at recent international tournaments",
@@ -30,14 +430,6 @@
     "source": "BBC",
     "published": "Wed, 09 Dec 2026 17:01:50 GMT",
     "timestamp": 1796835710.0
-  },
-  {
-    "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
-    "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 16:59:42 GMT",
-    "timestamp": 1796835582.0
   },
   {
     "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
@@ -66,26 +458,10 @@
   {
     "title": "Elephant grave offers rare glimpse into life of early humans",
     "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
+    "category": "Africa",
     "source": "BBC",
     "published": "Wed, 09 Dec 2026 16:15:16 GMT",
     "timestamp": 1796832916.0
-  },
-  {
-    "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 16:08:33 GMT",
-    "timestamp": 1796832513.0
-  },
-  {
-    "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 16:08:16 GMT",
-    "timestamp": 1796832496.0
   },
   {
     "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
@@ -128,14 +504,6 @@
     "timestamp": 1796830805.0
   },
   {
-    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-    "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 15:39:22 GMT",
-    "timestamp": 1796830762.0
-  },
-  {
     "title": "Everybody must see penalty threshold 'immensely' lower this term - McInnes",
     "url": "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo?at_medium=RSS&at_campaign=rss",
     "category": "Sports",
@@ -152,7 +520,7 @@
     "timestamp": 1796828188.0
   },
   {
-    "title": "Why the Man City scandal has been met by wall of silence in Abu Dhabi",
+    "title": "Why Man City scandal has been met by wall of silence in Abu Dhabi",
     "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
     "category": "Sports",
     "source": "BBC",
@@ -258,7 +626,7 @@
   {
     "title": "Springboks assistant coach banned like Erasmus",
     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr4gn48g8qywo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
+    "category": "Africa",
     "source": "BBC",
     "published": "Wed, 09 Dec 2026 11:22:56 GMT",
     "timestamp": 1796815376.0
@@ -272,15 +640,7 @@
     "timestamp": 1796815047.0
   },
   {
-    "title": "TikTok first company to be fined under Australia's social media ban",
-    "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 11:01:36 GMT",
-    "timestamp": 1796814096.0
-  },
-  {
-    "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+    "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
     "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
     "category": "Technology",
     "source": "BBC",
@@ -392,7 +752,7 @@
     "timestamp": 1796803272.0
   },
   {
-    "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
+    "title": "More sprints and engine tweaks - what's new in F1 for 2027?",
     "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
     "category": "Sports",
     "source": "BBC",
@@ -438,365 +798,5 @@
     "source": "BBC",
     "published": "Wed, 09 Dec 2026 06:25:30 GMT",
     "timestamp": 1796797530.0
-  },
-  {
-    "title": "Toy swap event cuts Christmas costs and waste",
-    "url": "https://www.bbc.co.uk/news/articles/cwvg2z40dzllo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 06:23:37 GMT",
-    "timestamp": 1796797417.0
-  },
-  {
-    "title": "'Sikh temple helped my mum at Christmas'",
-    "url": "https://www.bbc.co.uk/news/articles/cwdr105045xno?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 06:08:25 GMT",
-    "timestamp": 1796796505.0
-  },
-  {
-    "title": "More than the Score",
-    "url": "https://www.bbc.co.uk/sounds/play/w3ct9tpg?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 06:00:00 GMT",
-    "timestamp": 1796796000.0
-  },
-  {
-    "title": "UN warns drug money is fuelling violence across Africa",
-    "url": "https://www.bbc.co.uk/news/articles/cmkgdpk822yko?at_medium=RSS&at_campaign=rss",
-    "category": "Africa",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 05:58:34 GMT",
-    "timestamp": 1796795914.0
-  },
-  {
-    "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-    "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 05:54:58 GMT",
-    "timestamp": 1796795698.0
-  },
-  {
-    "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
-    "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
-    "category": "Africa",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 03:33:02 GMT",
-    "timestamp": 1796787182.0
-  },
-  {
-    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 02:54:35 GMT",
-    "timestamp": 1796784875.0
-  },
-  {
-    "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 00:07:34 GMT",
-    "timestamp": 1796774854.0
-  },
-  {
-    "title": "Are you one of the millions who will get a £10 Christmas bonus?",
-    "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 00:00:11 GMT",
-    "timestamp": 1796774411.0
-  },
-  {
-    "title": "A resurgence for the soap that grows on trees",
-    "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Wed, 09 Dec 2026 00:00:08 GMT",
-    "timestamp": 1796774408.0
-  },
-  {
-    "title": "No protests, but no win - Man Utd take precautions after fan unrest",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 23:51:39 GMT",
-    "timestamp": 1796773899.0
-  },
-  {
-    "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
-    "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 23:31:09 GMT",
-    "timestamp": 1796772669.0
-  },
-  {
-    "title": "What we know about New York subway killing of chef Liang Jie Cai",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 23:10:52 GMT",
-    "timestamp": 1796771452.0
-  },
-  {
-    "title": "Greedy Wrexham take nothing for granted amid upturn",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 22:48:02 GMT",
-    "timestamp": 1796770082.0
-  },
-  {
-    "title": "Maher targets Olympics after season-ending surgery",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c623j2gmd1xlo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 22:26:25 GMT",
-    "timestamp": 1796768785.0
-  },
-  {
-    "title": "White apologised to Obamas for Hokit insults",
-    "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/crkgvplj2q73o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 22:14:47 GMT",
-    "timestamp": 1796768087.0
-  },
-  {
-    "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-    "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 22:09:55 GMT",
-    "timestamp": 1796767795.0
-  },
-  {
-    "title": "What AOC's Senate run could mean for her political future",
-    "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 21:24:03 GMT",
-    "timestamp": 1796765043.0
-  },
-  {
-    "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 21:06:21 GMT",
-    "timestamp": 1796763981.0
-  },
-  {
-    "title": "Tech Life",
-    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 21:00:00 GMT",
-    "timestamp": 1796763600.0
-  },
-  {
-    "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
-    "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 20:53:55 GMT",
-    "timestamp": 1796763235.0
-  },
-  {
-    "title": "Carse in contention for Test return in South Africa",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 20:23:12 GMT",
-    "timestamp": 1796761392.0
-  },
-  {
-    "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 19:15:56 GMT",
-    "timestamp": 1796757356.0
-  },
-  {
-    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 18:58:15 GMT",
-    "timestamp": 1796756295.0
-  },
-  {
-    "title": "Keane in talks over New York City FC head coach job",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 18:38:32 GMT",
-    "timestamp": 1796755112.0
-  },
-  {
-    "title": "Klitschko predicts victory for 'powerhouse' Joshua",
-    "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 18:20:50 GMT",
-    "timestamp": 1796754050.0
-  },
-  {
-    "title": "Fire destroys ex-British Superbike champion's bikes",
-    "url": "https://www.bbc.co.uk/news/articles/c34gn0vjg70ko?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 18:16:03 GMT",
-    "timestamp": 1796753763.0
-  },
-  {
-    "title": "Time is not right yet to engage with Khawaja - Cummins",
-    "url": "https://www.bbc.co.uk/sport/cricket/videos/cm4gn53305ydo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 17:51:12 GMT",
-    "timestamp": 1796752272.0
-  },
-  {
-    "title": "World on borrowed time with AI safety, Microsoft warns",
-    "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 17:47:05 GMT",
-    "timestamp": 1796752025.0
-  },
-  {
-    "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-    "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 17:18:43 GMT",
-    "timestamp": 1796750323.0
-  },
-  {
-    "title": "Ex-England captain Stokes signs new Durham deal",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkg5p8wp0r5o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 17:16:27 GMT",
-    "timestamp": 1796750187.0
-  },
-  {
-    "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-    "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-    "category": "Technology",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 17:14:28 GMT",
-    "timestamp": 1796750068.0
-  },
-  {
-    "title": "Athletes should not be punished if their country is at war - Coventry",
-    "url": "https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 16:58:49 GMT",
-    "timestamp": 1796749129.0
-  },
-  {
-    "title": "Far right takes power in German state for first time since World War Two",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 16:56:50 GMT",
-    "timestamp": 1796749010.0
-  },
-  {
-    "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-    "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-    "category": "Africa",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 16:42:33 GMT",
-    "timestamp": 1796748153.0
-  },
-  {
-    "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-    "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 16:34:44 GMT",
-    "timestamp": 1796747684.0
-  },
-  {
-    "title": "Manchester City say their defence is irrefutable - this is their argument",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 16:11:05 GMT",
-    "timestamp": 1796746265.0
-  },
-  {
-    "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 15:51:56 GMT",
-    "timestamp": 1796745116.0
-  },
-  {
-    "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-    "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 15:47:05 GMT",
-    "timestamp": 1796744825.0
-  },
-  {
-    "title": "Loughnane breaks record for Flat wins in calendar year",
-    "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c3grep0z8y7wo?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 15:40:41 GMT",
-    "timestamp": 1796744441.0
-  },
-  {
-    "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-    "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-    "category": "World",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 15:16:32 GMT",
-    "timestamp": 1796742992.0
-  },
-  {
-    "title": "$1m plan for bare-knuckle 'Champions League'",
-    "url": "https://www.bbc.co.uk/sport/boxing/articles/c6x2814392j4o?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 14:53:23 GMT",
-    "timestamp": 1796741603.0
-  },
-  {
-    "title": "'Don't go without', says council in festive food offer",
-    "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 13:56:50 GMT",
-    "timestamp": 1796738210.0
-  },
-  {
-    "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-    "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-    "category": "Business",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 13:37:16 GMT",
-    "timestamp": 1796737036.0
-  },
-  {
-    "title": "Man Utd fan group rules out protest before Leipzig game",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "Tue, 08 Dec 2026 13:07:35 GMT",
-    "timestamp": 1796735255.0
   }
 ]
