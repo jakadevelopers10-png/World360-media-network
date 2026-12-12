@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Sports presenter Mike Bushell leaving BBC after 37 years
+Belgium's prime minister resigns after failed budget negotiations
 
 CATEGORY:
-Sports
+World
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Sports presenter Mike Bushell leaving BBC after 37 years
+Belgium's prime minister resigns after failed budget negotiations
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Sports presenter Mike Bushell leaving BBC after 37 years"
+"Belgium's prime minister resigns after failed budget negotiations"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Sports presenter Mike Bushell leaving BBC after 37 years
+Belgium's prime minister resigns after failed budget negotiations
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

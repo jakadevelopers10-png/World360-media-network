@@ -1,56 +1,56 @@
 [
   {
-    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "title": "Belgium's prime minister resigns after failed budget negotiations",
     "category": "World",
     "source": "BBC",
     "published": "12 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-one-person-killed-in-targeted-attack-on-muslim-community-at-milwa.png",
-    "video_script": "video_scripts/01-one-person-killed-in-targeted-attack-on-muslim-community-at-milwa.txt"
+    "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-belgium-s-prime-minister-resigns-after-failed-budget-negotiations.png",
+    "video_script": "video_scripts/01-belgium-s-prime-minister-resigns-after-failed-budget-negotiations.txt"
   },
   {
-    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-    "category": "World",
-    "source": "BBC",
-    "published": "12 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-ex-catalan-president-renews-independence-call-after-returning-to-.png",
-    "video_script": "video_scripts/02-ex-catalan-president-renews-independence-call-after-returning-to-.txt"
-  },
-  {
-    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "category": "World",
-    "source": "BBC",
-    "published": "12 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-gaza-doctors-save-baby-delivered-from-mother-killed-in-israeli-ai.png",
-    "video_script": "video_scripts/03-gaza-doctors-save-baby-delivered-from-mother-killed-in-israeli-ai.txt"
-  },
-  {
-    "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
+    "title": "All you need to know about World Darts Championship",
     "category": "Sports",
     "source": "BBC",
     "published": "12 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-sports-presenter-mike-bushell-leaving-bbc-after-37-years.png",
-    "video_script": "video_scripts/04-sports-presenter-mike-bushell-leaving-bbc-after-37-years.txt"
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-all-you-need-to-know-about-world-darts-championship.png",
+    "video_script": "video_scripts/02-all-you-need-to-know-about-world-darts-championship.txt"
   },
   {
-    "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+    "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
     "category": "World",
     "source": "BBC",
     "published": "12 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-it-s-a-catastrophe-moment-blast-rips-through-serbia-explosives-fa.png",
-    "video_script": "video_scripts/05-it-s-a-catastrophe-moment-blast-rips-through-serbia-explosives-fa.txt"
+    "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-serbia-explosion-survivors-describe-waking-to-screams-and-blasts-.png",
+    "video_script": "video_scripts/03-serbia-explosion-survivors-describe-waking-to-screams-and-blasts-.txt"
   },
   {
-    "title": "FIA rejects McLaren bid to overturn Norris penalty",
+    "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
     "category": "Sports",
     "source": "BBC",
     "published": "12 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-fia-rejects-mclaren-bid-to-overturn-norris-penalty.png",
-    "video_script": "video_scripts/06-fia-rejects-mclaren-bid-to-overturn-norris-penalty.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-chelsea-hammer-rivals-lionesses-as-london-remains-royal-blue.png",
+    "video_script": "video_scripts/04-chelsea-hammer-rivals-lionesses-as-london-remains-royal-blue.txt"
+  },
+  {
+    "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "12 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-every-team-wants-to-beat-us-bronze-praises-chelsea-spirit.png",
+    "video_script": "video_scripts/05-every-team-wants-to-beat-us-bronze-praises-chelsea-spirit.txt"
+  },
+  {
+    "title": "Ospreys edge out Harlequins to boost knockout hopes",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "12 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6782gzx5v2jo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-ospreys-edge-out-harlequins-to-boost-knockout-hopes.png",
+    "video_script": "video_scripts/06-ospreys-edge-out-harlequins-to-boost-knockout-hopes.txt"
   }
 ]
