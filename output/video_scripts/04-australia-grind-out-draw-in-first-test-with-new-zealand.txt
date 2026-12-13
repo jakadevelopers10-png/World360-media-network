@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-What we know about the deadly Serbia factory blast
+Australia grind out draw in first Test with New Zealand
 
 CATEGORY:
-World
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-What we know about the deadly Serbia factory blast
+Australia grind out draw in first Test with New Zealand
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"What we know about the deadly Serbia factory blast"
+"Australia grind out draw in first Test with New Zealand"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-What we know about the deadly Serbia factory blast
+Australia grind out draw in first Test with New Zealand
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
