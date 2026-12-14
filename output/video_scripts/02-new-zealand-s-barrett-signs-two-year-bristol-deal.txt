@@ -4,16 +4,16 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-TV actor Lee Majors dies aged 87
+New Zealand's Barrett signs two-year Bristol deal
 
 CATEGORY:
-World
+Sports
 
 SOURCE:
 BBC
 
 PUBLISHED:
-13 Dec 2026
+14 Dec 2026
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-TV actor Lee Majors dies aged 87
+New Zealand's Barrett signs two-year Bristol deal
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"TV actor Lee Majors dies aged 87"
+"New Zealand's Barrett signs two-year Bristol deal"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-TV actor Lee Majors dies aged 87
+New Zealand's Barrett signs two-year Bristol deal
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
