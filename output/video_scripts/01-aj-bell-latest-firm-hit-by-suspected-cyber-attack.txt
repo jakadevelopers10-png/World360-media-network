@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Israel's new cabinet approves inquiry into 7 October 2023 attack
+AJ Bell latest firm hit by suspected cyber attack
 
 CATEGORY:
-World
+Business
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Israel's new cabinet approves inquiry into 7 October 2023 attack
+AJ Bell latest firm hit by suspected cyber attack
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Israel's new cabinet approves inquiry into 7 October 2023 attack"
+"AJ Bell latest firm hit by suspected cyber attack"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Israel's new cabinet approves inquiry into 7 October 2023 attack
+AJ Bell latest firm hit by suspected cyber attack
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
