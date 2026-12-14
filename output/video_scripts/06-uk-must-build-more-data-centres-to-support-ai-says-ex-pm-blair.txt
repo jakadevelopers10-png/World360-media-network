@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Woman wins a shop rent-free for a year
+UK must build more data centres to support AI, says ex-PM Blair
 
 CATEGORY:
-Business
+Technology
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Woman wins a shop rent-free for a year
+UK must build more data centres to support AI, says ex-PM Blair
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Woman wins a shop rent-free for a year"
+"UK must build more data centres to support AI, says ex-PM Blair"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Woman wins a shop rent-free for a year
+UK must build more data centres to support AI, says ex-PM Blair
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss
 
 ========================================
 

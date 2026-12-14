@@ -1,56 +1,56 @@
 [
   {
-    "title": "AJ Bell latest firm hit by suspected cyber attack",
-    "category": "Business",
+    "title": "Japanese choose 'storm' as nation's word of the year",
+    "category": "World",
     "source": "BBC",
     "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-aj-bell-latest-firm-hit-by-suspected-cyber-attack.png",
-    "video_script": "video_scripts/01-aj-bell-latest-firm-hit-by-suspected-cyber-attack.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-japanese-choose-storm-as-nation-s-word-of-the-year.png",
+    "video_script": "video_scripts/01-japanese-choose-storm-as-nation-s-word-of-the-year.txt"
   },
   {
-    "title": "'A force of nature' - Rangers & Scotland winger Johnston dies",
+    "title": "Six-game ban is sad and weird - Springboks' Erasmus",
     "category": "Sports",
     "source": "BBC",
     "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-a-force-of-nature-rangers-scotland-winger-johnston-dies.png",
-    "video_script": "video_scripts/02-a-force-of-nature-rangers-scotland-winger-johnston-dies.txt"
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-six-game-ban-is-sad-and-weird-springboks-erasmus.png",
+    "video_script": "video_scripts/02-six-game-ban-is-sad-and-weird-springboks-erasmus.txt"
   },
   {
-    "title": "'Our main concern is making sure everyone sees 2027'",
-    "category": "Sports",
+    "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+    "category": "World",
     "source": "BBC",
     "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/articles/c6regr1jw5x2o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-our-main-concern-is-making-sure-everyone-sees-2027.png",
-    "video_script": "video_scripts/03-our-main-concern-is-making-sure-everyone-sees-2027.txt"
+    "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-russia-confirms-christmas-and-new-year-ceasefires-in-ukraine.png",
+    "video_script": "video_scripts/03-russia-confirms-christmas-and-new-year-ceasefires-in-ukraine.txt"
   },
   {
-    "title": "How Man Utd defence has got worse - and a dilemma for January",
-    "category": "Sports",
+    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "category": "World",
     "source": "BBC",
     "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-how-man-utd-defence-has-got-worse-and-a-dilemma-for-january.png",
-    "video_script": "video_scripts/04-how-man-utd-defence-has-got-worse-and-a-dilemma-for-january.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-israel-s-new-cabinet-approves-inquiry-into-7-october-2023-attack.png",
+    "video_script": "video_scripts/04-israel-s-new-cabinet-approves-inquiry-into-7-october-2023-attack.txt"
   },
   {
-    "title": "Woman wins a shop rent-free for a year",
-    "category": "Business",
+    "title": "At least 13 killed in armed attack in Colombia, president says",
+    "category": "World",
     "source": "BBC",
     "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-woman-wins-a-shop-rent-free-for-a-year.png",
-    "video_script": "video_scripts/05-woman-wins-a-shop-rent-free-for-a-year.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-at-least-13-killed-in-armed-attack-in-colombia-president-says.png",
+    "video_script": "video_scripts/05-at-least-13-killed-in-armed-attack-in-colombia-president-says.txt"
   },
   {
-    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    "category": "Business",
+    "title": "UK must build more data centres to support AI, says ex-PM Blair",
+    "category": "Technology",
     "source": "BBC",
     "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-meta-resolves-outage-after-instagram-facebook-and-whatsapp-go-dow.png",
-    "video_script": "video_scripts/06-meta-resolves-outage-after-instagram-facebook-and-whatsapp-go-dow.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-uk-must-build-more-data-centres-to-support-ai-says-ex-pm-blair.png",
+    "video_script": "video_scripts/06-uk-must-build-more-data-centres-to-support-ai-says-ex-pm-blair.txt"
   }
 ]

@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-AJ Bell latest firm hit by suspected cyber attack
+Russia confirms Christmas and New Year ceasefires in Ukraine
 
 CATEGORY:
-Business
+World
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-AJ Bell latest firm hit by suspected cyber attack
+Russia confirms Christmas and New Year ceasefires in Ukraine
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"AJ Bell latest firm hit by suspected cyber attack"
+"Russia confirms Christmas and New Year ceasefires in Ukraine"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-AJ Bell latest firm hit by suspected cyber attack
+Russia confirms Christmas and New Year ceasefires in Ukraine
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
