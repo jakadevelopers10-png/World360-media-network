@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Billionaire Warren Buffett leaves millions for longtime employees
+Watch London International Horse Show on BBC
 
 CATEGORY:
-Business
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Billionaire Warren Buffett leaves millions for longtime employees
+Watch London International Horse Show on BBC
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Billionaire Warren Buffett leaves millions for longtime employees"
+"Watch London International Horse Show on BBC"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Billionaire Warren Buffett leaves millions for longtime employees
+Watch London International Horse Show on BBC
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/equestrian/articles/cm0rklgdype8o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
