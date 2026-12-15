@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Dangerous AI incident could be weeks aways, warns PM
+Cushing leading candidate to become Arsenal head coach
 
 CATEGORY:
-Technology
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Dangerous AI incident could be weeks aways, warns PM
+Cushing leading candidate to become Arsenal head coach
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Dangerous AI incident could be weeks aways, warns PM"
+"Cushing leading candidate to become Arsenal head coach"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Dangerous AI incident could be weeks aways, warns PM
+Cushing leading candidate to become Arsenal head coach
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

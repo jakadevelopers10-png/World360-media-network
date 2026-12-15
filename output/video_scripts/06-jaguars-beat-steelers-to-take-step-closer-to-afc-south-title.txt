@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Pay growth fails to outstrip price rises for first time in more than three years
+Jaguars beat Steelers to take step closer to AFC South title
 
 CATEGORY:
-Business
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Pay growth fails to outstrip price rises for first time in more than three years
+Jaguars beat Steelers to take step closer to AFC South title
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Pay growth fails to outstrip price rises for first time in more than three years"
+"Jaguars beat Steelers to take step closer to AFC South title"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Pay growth fails to outstrip price rises for first time in more than three years
+Jaguars beat Steelers to take step closer to AFC South title
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/american-football/videos/cwdr18ymmpv6o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
