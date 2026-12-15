@@ -1,56 +1,56 @@
 [
   {
-    "title": "Japanese choose 'storm' as nation's word of the year",
+    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
     "category": "World",
     "source": "BBC",
-    "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-japanese-choose-storm-as-nation-s-word-of-the-year.png",
-    "video_script": "video_scripts/01-japanese-choose-storm-as-nation-s-word-of-the-year.txt"
+    "published": "15 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-puti.png",
+    "video_script": "video_scripts/01-trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-puti.txt"
   },
   {
-    "title": "Six-game ban is sad and weird - Springboks' Erasmus",
-    "category": "Sports",
+    "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+    "category": "Business",
     "source": "BBC",
-    "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-six-game-ban-is-sad-and-weird-springboks-erasmus.png",
-    "video_script": "video_scripts/02-six-game-ban-is-sad-and-weird-springboks-erasmus.txt"
+    "published": "15 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-pay-growth-fails-to-outstrip-price-rises-for-first-time-in-more-t.png",
+    "video_script": "video_scripts/02-pay-growth-fails-to-outstrip-price-rises-for-first-time-in-more-t.txt"
   },
   {
-    "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-    "category": "World",
-    "source": "BBC",
-    "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-russia-confirms-christmas-and-new-year-ceasefires-in-ukraine.png",
-    "video_script": "video_scripts/03-russia-confirms-christmas-and-new-year-ceasefires-in-ukraine.txt"
-  },
-  {
-    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-    "category": "World",
-    "source": "BBC",
-    "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-israel-s-new-cabinet-approves-inquiry-into-7-october-2023-attack.png",
-    "video_script": "video_scripts/04-israel-s-new-cabinet-approves-inquiry-into-7-october-2023-attack.txt"
-  },
-  {
-    "title": "At least 13 killed in armed attack in Colombia, president says",
-    "category": "World",
-    "source": "BBC",
-    "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-at-least-13-killed-in-armed-attack-in-colombia-president-says.png",
-    "video_script": "video_scripts/05-at-least-13-killed-in-armed-attack-in-colombia-president-says.txt"
-  },
-  {
-    "title": "UK must build more data centres to support AI, says ex-PM Blair",
+    "title": "Dangerous AI incident could be weeks aways, warns PM",
     "category": "Technology",
     "source": "BBC",
-    "published": "14 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-uk-must-build-more-data-centres-to-support-ai-says-ex-pm-blair.png",
-    "video_script": "video_scripts/06-uk-must-build-more-data-centres-to-support-ai-says-ex-pm-blair.txt"
+    "published": "15 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-dangerous-ai-incident-could-be-weeks-aways-warns-pm.png",
+    "video_script": "video_scripts/03-dangerous-ai-incident-could-be-weeks-aways-warns-pm.txt"
+  },
+  {
+    "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+    "category": "Africa",
+    "source": "BBC",
+    "published": "15 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-ghana-s-controversial-anti-lgbt-bill-heads-to-president-for-appro.png",
+    "video_script": "video_scripts/04-ghana-s-controversial-anti-lgbt-bill-heads-to-president-for-appro.txt"
+  },
+  {
+    "title": "The Irishman thriving in Norway after leaving Liverpool",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "15 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-the-irishman-thriving-in-norway-after-leaving-liverpool.png",
+    "video_script": "video_scripts/05-the-irishman-thriving-in-norway-after-leaving-liverpool.txt"
+  },
+  {
+    "title": "'Some of them I do not like', Trump on G20 leaders",
+    "category": "World",
+    "source": "BBC",
+    "published": "15 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-some-of-them-i-do-not-like-trump-on-g20-leaders.png",
+    "video_script": "video_scripts/06-some-of-them-i-do-not-like-trump-on-g20-leaders.txt"
   }
 ]
