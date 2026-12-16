@@ -1,56 +1,56 @@
 [
   {
-    "title": "Is Christmas more expensive this year?",
-    "category": "Business",
-    "source": "BBC",
-    "published": "16 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-is-christmas-more-expensive-this-year.png",
-    "video_script": "video_scripts/01-is-christmas-more-expensive-this-year.txt"
-  },
-  {
-    "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "16 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-nonsense-clubs-frustrated-by-potential-man-city-january-transfers.png",
-    "video_script": "video_scripts/02-nonsense-clubs-frustrated-by-potential-man-city-january-transfers.txt"
-  },
-  {
-    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "category": "Business",
-    "source": "BBC",
-    "published": "16 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-the-range-wilko-and-homebase-warn-customer-data-accessed-in-lates.png",
-    "video_script": "video_scripts/03-the-range-wilko-and-homebase-warn-customer-data-accessed-in-lates.txt"
-  },
-  {
-    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
     "category": "World",
     "source": "BBC",
     "published": "16 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-trump-closes-g20-summit-saying-putin-wants-a-deal-but-zelensky-do.png",
-    "video_script": "video_scripts/04-trump-closes-g20-summit-saying-putin-wants-a-deal-but-zelensky-do.txt"
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-two-un-peacekeepers-killed-by-israeli-artillery-fire-in-southern-.png",
+    "video_script": "video_scripts/01-two-un-peacekeepers-killed-by-israeli-artillery-fire-in-southern-.txt"
   },
   {
-    "title": "Boxer Khelif wins first fight since Olympic controversy",
+    "title": "All you need to know about World Darts Championship",
     "category": "Sports",
     "source": "BBC",
     "published": "16 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-boxer-khelif-wins-first-fight-since-olympic-controversy.png",
-    "video_script": "video_scripts/05-boxer-khelif-wins-first-fight-since-olympic-controversy.txt"
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-all-you-need-to-know-about-world-darts-championship.png",
+    "video_script": "video_scripts/02-all-you-need-to-know-about-world-darts-championship.txt"
   },
   {
-    "title": "Baker becomes IPL's most expensive England player & Stokes returns",
+    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+    "category": "World",
+    "source": "BBC",
+    "published": "16 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-us-supreme-court-agrees-to-hear-trump-s-appeal-in-e-jean-carroll-.png",
+    "video_script": "video_scripts/03-us-supreme-court-agrees-to-hear-trump-s-appeal-in-e-jean-carroll-.txt"
+  },
+  {
+    "title": "Scheffler equals Woods record with fifth PGA Tour award",
     "category": "Sports",
     "source": "BBC",
     "published": "16 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-baker-becomes-ipl-s-most-expensive-england-player-stokes-returns.png",
-    "video_script": "video_scripts/06-baker-becomes-ipl-s-most-expensive-england-player-stokes-returns.txt"
+    "url": "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-scheffler-equals-woods-record-with-fifth-pga-tour-award.png",
+    "video_script": "video_scripts/04-scheffler-equals-woods-record-with-fifth-pga-tour-award.txt"
+  },
+  {
+    "title": "Inside Dragons: Welsh rugby's great contradiction",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "16 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr3eglljlvkdo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-inside-dragons-welsh-rugby-s-great-contradiction.png",
+    "video_script": "video_scripts/05-inside-dragons-welsh-rugby-s-great-contradiction.txt"
+  },
+  {
+    "title": "Fifa to revamp Peace Prize after Trump controversy",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "16 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-fifa-to-revamp-peace-prize-after-trump-controversy.png",
+    "video_script": "video_scripts/06-fifa-to-revamp-peace-prize-after-trump-controversy.txt"
   }
 ]
