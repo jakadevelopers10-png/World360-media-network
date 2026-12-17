@@ -4,16 +4,16 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-All you need to know about World Darts Championship
+Nigeria hit by nationwide blackout after power grid collapse
 
 CATEGORY:
-Sports
+Africa
 
 SOURCE:
 BBC
 
 PUBLISHED:
-16 Dec 2026
+17 Dec 2026
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-All you need to know about World Darts Championship
+Nigeria hit by nationwide blackout after power grid collapse
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"All you need to know about World Darts Championship"
+"Nigeria hit by nationwide blackout after power grid collapse"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-All you need to know about World Darts Championship
+Nigeria hit by nationwide blackout after power grid collapse
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss
 
 ========================================
 
