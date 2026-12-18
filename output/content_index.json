@@ -1,30 +1,39 @@
 [
   {
-    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-    "category": "Technology",
-    "source": "BBC",
-    "published": "18 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-anthropic-unveils-hundreds-of-potential-biological-ai-discoveries.png",
-    "video_script": "video_scripts/01-anthropic-unveils-hundreds-of-potential-biological-ai-discoveries.txt"
-  },
-  {
-    "title": "Who am I? Plus today's other quizzes",
+    "title": "Man Utd boss Pochettino happy with Rashford talks",
     "category": "Sports",
     "source": "BBC",
     "published": "18 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-who-am-i-plus-today-s-other-quizzes.png",
-    "video_script": "video_scripts/02-who-am-i-plus-today-s-other-quizzes.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-man-utd-boss-pochettino-happy-with-rashford-talks.png",
+    "video_script": "video_scripts/01-man-utd-boss-pochettino-happy-with-rashford-talks.txt"
   },
   {
-    "title": "'Judge me on the cost of living' says PM",
-    "category": "Business",
+    "title": "Purdy powers 49ers past Chargers for seventh straight win",
+    "category": "Sports",
     "source": "BBC",
     "published": "18 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-judge-me-on-the-cost-of-living-says-pm.png",
-    "video_script": "video_scripts/03-judge-me-on-the-cost-of-living-says-pm.txt"
+    "url": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-purdy-powers-49ers-past-chargers-for-seventh-straight-win.png",
+    "video_script": "video_scripts/02-purdy-powers-49ers-past-chargers-for-seventh-straight-win.txt"
+  },
+  {
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "category": "World",
+    "source": "BBC",
+    "published": "18 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-ukraine-strikes-russian-bridge-to-crimea-moscow-installed-officia.png",
+    "video_script": "video_scripts/03-ukraine-strikes-russian-bridge-to-crimea-moscow-installed-officia.txt"
+  },
+  {
+    "title": "Rapper's locker room visit regrettable - Sharks",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "18 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-rapper-s-locker-room-visit-regrettable-sharks.png",
+    "video_script": "video_scripts/04-rapper-s-locker-room-visit-regrettable-sharks.txt"
   },
   {
     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
@@ -32,25 +41,16 @@
     "source": "BBC",
     "published": "18 Dec 2026",
     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-trump-says-he-has-nothing-to-hide-after-congress-overrides-epstei.png",
-    "video_script": "video_scripts/04-trump-says-he-has-nothing-to-hide-after-congress-overrides-epstei.txt"
+    "graphic": "news_graphics/05-trump-says-he-has-nothing-to-hide-after-congress-overrides-epstei.png",
+    "video_script": "video_scripts/05-trump-says-he-has-nothing-to-hide-after-congress-overrides-epstei.txt"
   },
   {
-    "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-    "category": "World",
-    "source": "BBC",
-    "published": "18 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-analysis-trump-faces-onslaught-from-congress-in-preview-of-what-s.png",
-    "video_script": "video_scripts/05-analysis-trump-faces-onslaught-from-congress-in-preview-of-what-s.txt"
-  },
-  {
-    "title": "Crypto thefts soar past $9bn to new high, researchers say",
+    "title": "Flood of console sales for GTA 6 drives up UK retail activity",
     "category": "Business",
     "source": "BBC",
     "published": "18 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-crypto-thefts-soar-past-9bn-to-new-high-researchers-say.png",
-    "video_script": "video_scripts/06-crypto-thefts-soar-past-9bn-to-new-high-researchers-say.txt"
+    "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-flood-of-console-sales-for-gta-6-drives-up-uk-retail-activity.png",
+    "video_script": "video_scripts/06-flood-of-console-sales-for-gta-6-drives-up-uk-retail-activity.txt"
   }
 ]

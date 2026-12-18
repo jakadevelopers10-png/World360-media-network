@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Crypto thefts soar past $9bn to new high, researchers say
+Purdy powers 49ers past Chargers for seventh straight win
 
 CATEGORY:
-Business
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Crypto thefts soar past $9bn to new high, researchers say
+Purdy powers 49ers past Chargers for seventh straight win
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Crypto thefts soar past $9bn to new high, researchers say"
+"Purdy powers 49ers past Chargers for seventh straight win"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Crypto thefts soar past $9bn to new high, researchers say
+Purdy powers 49ers past Chargers for seventh straight win
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
