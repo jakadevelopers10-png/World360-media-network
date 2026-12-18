@@ -4,16 +4,16 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Fan protests, relegation fears - Lazio are Serie A's surprise leaders
+Anthropic unveils hundreds of potential biological AI discoveries
 
 CATEGORY:
-Sports
+Technology
 
 SOURCE:
 BBC
 
 PUBLISHED:
-17 Dec 2026
+18 Dec 2026
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Fan protests, relegation fears - Lazio are Serie A's surprise leaders
+Anthropic unveils hundreds of potential biological AI discoveries
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Fan protests, relegation fears - Lazio are Serie A's surprise leaders"
+"Anthropic unveils hundreds of potential biological AI discoveries"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Fan protests, relegation fears - Lazio are Serie A's surprise leaders
+Anthropic unveils hundreds of potential biological AI discoveries
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss
 
 ========================================
 

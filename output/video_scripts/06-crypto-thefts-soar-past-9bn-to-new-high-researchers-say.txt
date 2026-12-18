@@ -4,16 +4,16 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-World Darts Championship schedule and results
+Crypto thefts soar past $9bn to new high, researchers say
 
 CATEGORY:
-Sports
+Business
 
 SOURCE:
 BBC
 
 PUBLISHED:
-17 Dec 2026
+18 Dec 2026
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-World Darts Championship schedule and results
+Crypto thefts soar past $9bn to new high, researchers say
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"World Darts Championship schedule and results"
+"Crypto thefts soar past $9bn to new high, researchers say"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-World Darts Championship schedule and results
+Crypto thefts soar past $9bn to new high, researchers say
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

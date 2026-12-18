@@ -1,56 +1,56 @@
 [
   {
-    "title": "Bunting wins scrappy affair to reach round two",
+    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+    "category": "Technology",
+    "source": "BBC",
+    "published": "18 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-anthropic-unveils-hundreds-of-potential-biological-ai-discoveries.png",
+    "video_script": "video_scripts/01-anthropic-unveils-hundreds-of-potential-biological-ai-discoveries.txt"
+  },
+  {
+    "title": "Who am I? Plus today's other quizzes",
     "category": "Sports",
     "source": "BBC",
-    "published": "17 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-bunting-wins-scrappy-affair-to-reach-round-two.png",
-    "video_script": "video_scripts/01-bunting-wins-scrappy-affair-to-reach-round-two.txt"
+    "published": "18 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-who-am-i-plus-today-s-other-quizzes.png",
+    "video_script": "video_scripts/02-who-am-i-plus-today-s-other-quizzes.txt"
   },
   {
-    "title": "Nigeria hit by nationwide blackout after power grid collapse",
-    "category": "Africa",
-    "source": "BBC",
-    "published": "17 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-nigeria-hit-by-nationwide-blackout-after-power-grid-collapse.png",
-    "video_script": "video_scripts/02-nigeria-hit-by-nationwide-blackout-after-power-grid-collapse.txt"
-  },
-  {
-    "title": "Five countries to receive first ever payouts from UN climate fund",
-    "category": "Africa",
-    "source": "BBC",
-    "published": "17 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-five-countries-to-receive-first-ever-payouts-from-un-climate-fund.png",
-    "video_script": "video_scripts/03-five-countries-to-receive-first-ever-payouts-from-un-climate-fund.txt"
-  },
-  {
-    "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+    "title": "'Judge me on the cost of living' says PM",
     "category": "Business",
     "source": "BBC",
-    "published": "17 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-us-lawmakers-vote-to-ban-chinese-vehicle-sales-until-2042.png",
-    "video_script": "video_scripts/04-us-lawmakers-vote-to-ban-chinese-vehicle-sales-until-2042.txt"
+    "published": "18 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-judge-me-on-the-cost-of-living-says-pm.png",
+    "video_script": "video_scripts/03-judge-me-on-the-cost-of-living-says-pm.txt"
   },
   {
-    "title": "World Darts Championship schedule and results",
-    "category": "Sports",
+    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "category": "World",
     "source": "BBC",
-    "published": "17 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-world-darts-championship-schedule-and-results.png",
-    "video_script": "video_scripts/05-world-darts-championship-schedule-and-results.txt"
+    "published": "18 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-trump-says-he-has-nothing-to-hide-after-congress-overrides-epstei.png",
+    "video_script": "video_scripts/04-trump-says-he-has-nothing-to-hide-after-congress-overrides-epstei.txt"
   },
   {
-    "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-    "category": "Sports",
+    "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+    "category": "World",
     "source": "BBC",
-    "published": "17 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-fan-protests-relegation-fears-lazio-are-serie-a-s-surprise-leader.png",
-    "video_script": "video_scripts/06-fan-protests-relegation-fears-lazio-are-serie-a-s-surprise-leader.txt"
+    "published": "18 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-analysis-trump-faces-onslaught-from-congress-in-preview-of-what-s.png",
+    "video_script": "video_scripts/05-analysis-trump-faces-onslaught-from-congress-in-preview-of-what-s.txt"
+  },
+  {
+    "title": "Crypto thefts soar past $9bn to new high, researchers say",
+    "category": "Business",
+    "source": "BBC",
+    "published": "18 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-crypto-thefts-soar-past-9bn-to-new-high-researchers-say.png",
+    "video_script": "video_scripts/06-crypto-thefts-soar-past-9bn-to-new-high-researchers-say.txt"
   }
 ]
