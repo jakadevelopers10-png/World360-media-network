@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Flood of console sales for GTA 6 drives up UK retail activity
+Football regulator opens investigation into Hull City
 
 CATEGORY:
-Business
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Flood of console sales for GTA 6 drives up UK retail activity
+Football regulator opens investigation into Hull City
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Flood of console sales for GTA 6 drives up UK retail activity"
+"Football regulator opens investigation into Hull City"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Flood of console sales for GTA 6 drives up UK retail activity
+Football regulator opens investigation into Hull City
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss
 
 ========================================
 
