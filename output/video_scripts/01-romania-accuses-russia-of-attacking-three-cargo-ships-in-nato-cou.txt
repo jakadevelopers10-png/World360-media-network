@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-World title storm brewing between Cacace and Ball
+Romania accuses Russia of attacking three cargo ships in Nato country's waters
 
 CATEGORY:
-Sports
+World
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-World title storm brewing between Cacace and Ball
+Romania accuses Russia of attacking three cargo ships in Nato country's waters
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"World title storm brewing between Cacace and Ball"
+"Romania accuses Russia of attacking three cargo ships in Nato country's waters"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-World title storm brewing between Cacace and Ball
+Romania accuses Russia of attacking three cargo ships in Nato country's waters
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
 
 ========================================
 

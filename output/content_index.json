@@ -1,56 +1,56 @@
 [
   {
-    "title": "Muller and Gauld help Vancouver win first MLS Cup",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "category": "World",
+    "source": "BBC",
+    "published": "19 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-romania-accuses-russia-of-attacking-three-cargo-ships-in-nato-cou.png",
+    "video_script": "video_scripts/01-romania-accuses-russia-of-attacking-three-cargo-ships-in-nato-cou.txt"
+  },
+  {
+    "title": "World Darts Championship schedule and results",
     "category": "Sports",
     "source": "BBC",
     "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-muller-and-gauld-help-vancouver-win-first-mls-cup.png",
-    "video_script": "video_scripts/01-muller-and-gauld-help-vancouver-win-first-mls-cup.txt"
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-world-darts-championship-schedule-and-results.png",
+    "video_script": "video_scripts/02-world-darts-championship-schedule-and-results.txt"
   },
   {
-    "title": "World title storm brewing between Cacace and Ball",
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "category": "World",
+    "source": "BBC",
+    "published": "19 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-ukraine-says-it-has-identified-suspect-in-kyiv-car-bomb-that-kill.png",
+    "video_script": "video_scripts/03-ukraine-says-it-has-identified-suspect-in-kyiv-car-bomb-that-kill.txt"
+  },
+  {
+    "title": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk",
     "category": "Sports",
     "source": "BBC",
     "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-world-title-storm-brewing-between-cacace-and-ball.png",
-    "video_script": "video_scripts/02-world-title-storm-brewing-between-cacace-and-ball.txt"
+    "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-sir-alex-owned-25-1-shot-wade-out-wins-ascot-s-long-walk.png",
+    "video_script": "video_scripts/04-sir-alex-owned-25-1-shot-wade-out-wins-ascot-s-long-walk.txt"
   },
   {
-    "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+    "title": "Emotional Root leads England before Ackerman ton",
     "category": "Sports",
     "source": "BBC",
     "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-rangers-deeply-concerned-over-rommens-penalty-denial.png",
-    "video_script": "video_scripts/03-rangers-deeply-concerned-over-rommens-penalty-denial.txt"
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-emotional-root-leads-england-before-ackerman-ton.png",
+    "video_script": "video_scripts/05-emotional-root-leads-england-before-ackerman-ton.txt"
   },
   {
-    "title": "New Zealand lead despite another Head century",
+    "title": "Earps saves penalty as London City win at Aston Villa",
     "category": "Sports",
     "source": "BBC",
     "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-new-zealand-lead-despite-another-head-century.png",
-    "video_script": "video_scripts/04-new-zealand-lead-despite-another-head-century.txt"
-  },
-  {
-    "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-do-celtic-face-goalkeeping-conundrum-for-critical-spell.png",
-    "video_script": "video_scripts/05-do-celtic-face-goalkeeping-conundrum-for-critical-spell.txt"
-  },
-  {
-    "title": "Late Christmas shopping surge 'essential' says retail association",
-    "category": "Business",
-    "source": "BBC",
-    "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-late-christmas-shopping-surge-essential-says-retail-association.png",
-    "video_script": "video_scripts/06-late-christmas-shopping-surge-essential-says-retail-association.txt"
+    "url": "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-earps-saves-penalty-as-london-city-win-at-aston-villa.png",
+    "video_script": "video_scripts/06-earps-saves-penalty-as-london-city-win-at-aston-villa.txt"
   }
 ]
