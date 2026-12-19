@@ -4,7 +4,7 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Football regulator opens investigation into Hull City
+How swimming is trying to catch the eye beyond the Olympics
 
 CATEGORY:
 Sports
@@ -13,7 +13,7 @@ SOURCE:
 BBC
 
 PUBLISHED:
-18 Dec 2026
+19 Dec 2026
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Football regulator opens investigation into Hull City
+How swimming is trying to catch the eye beyond the Olympics
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Football regulator opens investigation into Hull City"
+"How swimming is trying to catch the eye beyond the Olympics"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Football regulator opens investigation into Hull City
+How swimming is trying to catch the eye beyond the Olympics
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss
 
 ========================================
 
