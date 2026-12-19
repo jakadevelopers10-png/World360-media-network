@@ -1,56 +1,56 @@
 [
   {
-    "title": "What's your total Christmas present spend?",
+    "title": "Muller and Gauld help Vancouver win first MLS Cup",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "19 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-muller-and-gauld-help-vancouver-win-first-mls-cup.png",
+    "video_script": "video_scripts/01-muller-and-gauld-help-vancouver-win-first-mls-cup.txt"
+  },
+  {
+    "title": "World title storm brewing between Cacace and Ball",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "19 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-world-title-storm-brewing-between-cacace-and-ball.png",
+    "video_script": "video_scripts/02-world-title-storm-brewing-between-cacace-and-ball.txt"
+  },
+  {
+    "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "19 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-rangers-deeply-concerned-over-rommens-penalty-denial.png",
+    "video_script": "video_scripts/03-rangers-deeply-concerned-over-rommens-penalty-denial.txt"
+  },
+  {
+    "title": "New Zealand lead despite another Head century",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "19 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-new-zealand-lead-despite-another-head-century.png",
+    "video_script": "video_scripts/04-new-zealand-lead-despite-another-head-century.txt"
+  },
+  {
+    "title": "Do Celtic face goalkeeping conundrum for critical spell?",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "19 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-do-celtic-face-goalkeeping-conundrum-for-critical-spell.png",
+    "video_script": "video_scripts/05-do-celtic-face-goalkeeping-conundrum-for-critical-spell.txt"
+  },
+  {
+    "title": "Late Christmas shopping surge 'essential' says retail association",
     "category": "Business",
     "source": "BBC",
     "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-what-s-your-total-christmas-present-spend.png",
-    "video_script": "video_scripts/01-what-s-your-total-christmas-present-spend.txt"
-  },
-  {
-    "title": "Who am I? Plus today's other quizzes",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-who-am-i-plus-today-s-other-quizzes.png",
-    "video_script": "video_scripts/02-who-am-i-plus-today-s-other-quizzes.txt"
-  },
-  {
-    "title": "How swimming is trying to catch the eye beyond the Olympics",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-how-swimming-is-trying-to-catch-the-eye-beyond-the-olympics.png",
-    "video_script": "video_scripts/03-how-swimming-is-trying-to-catch-the-eye-beyond-the-olympics.txt"
-  },
-  {
-    "title": "The people in football with a mission to save lives",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-the-people-in-football-with-a-mission-to-save-lives.png",
-    "video_script": "video_scripts/04-the-people-in-football-with-a-mission-to-save-lives.txt"
-  },
-  {
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "category": "World",
-    "source": "BBC",
-    "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-ukraine-strikes-russian-bridge-to-crimea-russia-says.png",
-    "video_script": "video_scripts/05-ukraine-strikes-russian-bridge-to-crimea-russia-says.txt"
-  },
-  {
-    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-    "category": "World",
-    "source": "BBC",
-    "published": "19 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-fiji-extends-state-of-disaster-as-el-ni-o-fuels-severe-drought.png",
-    "video_script": "video_scripts/06-fiji-extends-state-of-disaster-as-el-ni-o-fuels-severe-drought.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-late-christmas-shopping-surge-essential-says-retail-association.png",
+    "video_script": "video_scripts/06-late-christmas-shopping-surge-essential-says-retail-association.txt"
   }
 ]
