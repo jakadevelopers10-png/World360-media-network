@@ -1,56 +1,56 @@
 [
   {
-    "title": "The food banks relieving Christmas anxiety",
-    "category": "Business",
+    "title": "Jordan executes three men over deadly church shooting",
+    "category": "World",
     "source": "BBC",
     "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-the-food-banks-relieving-christmas-anxiety.png",
-    "video_script": "video_scripts/01-the-food-banks-relieving-christmas-anxiety.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-jordan-executes-three-men-over-deadly-church-shooting.png",
+    "video_script": "video_scripts/01-jordan-executes-three-men-over-deadly-church-shooting.txt"
   },
   {
-    "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-man-utd-s-january-signings-need-mentality-for-a-relegation-battle.png",
-    "video_script": "video_scripts/02-man-utd-s-january-signings-need-mentality-for-a-relegation-battle.txt"
-  },
-  {
-    "title": "The team established on Zoom with play-off dreams",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm4gng7prw11o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-the-team-established-on-zoom-with-play-off-dreams.png",
-    "video_script": "video_scripts/03-the-team-established-on-zoom-with-play-off-dreams.txt"
-  },
-  {
-    "title": "'I don't bounce any more' - Whitaker still jumping at 71",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-i-don-t-bounce-any-more-whitaker-still-jumping-at-71.png",
-    "video_script": "video_scripts/04-i-don-t-bounce-any-more-whitaker-still-jumping-at-71.txt"
-  },
-  {
-    "title": "Dozens injured as Israel anti-government protests turn violent",
+    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
     "category": "World",
     "source": "BBC",
     "published": "20 Dec 2026",
     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-dozens-injured-as-israel-anti-government-protests-turn-violent.png",
-    "video_script": "video_scripts/05-dozens-injured-as-israel-anti-government-protests-turn-violent.txt"
+    "graphic": "news_graphics/02-eisenkot-says-government-will-not-surrender-as-israel-protests-tu.png",
+    "video_script": "video_scripts/02-eisenkot-says-government-will-not-surrender-as-israel-protests-tu.txt"
   },
   {
-    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "category": "World",
+    "title": "'Get me Foster' - Cacace targets unification bout",
+    "category": "Sports",
     "source": "BBC",
     "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-australia-s-home-affairs-department-hit-in-latest-wave-of-cyber-a.png",
-    "video_script": "video_scripts/06-australia-s-home-affairs-department-hit-in-latest-wave-of-cyber-a.txt"
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cwm2j21z0zp8o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-get-me-foster-cacace-targets-unification-bout.png",
+    "video_script": "video_scripts/03-get-me-foster-cacace-targets-unification-bout.txt"
+  },
+  {
+    "title": "Bucks fined $15m for Trent Jr salary cap breach",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "20 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-bucks-fined-15m-for-trent-jr-salary-cap-breach.png",
+    "video_script": "video_scripts/04-bucks-fined-15m-for-trent-jr-salary-cap-breach.txt"
+  },
+  {
+    "title": "Iran bans sale of GTA 6 over violence and nudity",
+    "category": "Business",
+    "source": "BBC",
+    "published": "20 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-iran-bans-sale-of-gta-6-over-violence-and-nudity.png",
+    "video_script": "video_scripts/05-iran-bans-sale-of-gta-6-over-violence-and-nudity.txt"
+  },
+  {
+    "title": "New Zealand declare to set up thrilling finish v Australia",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "20 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-new-zealand-declare-to-set-up-thrilling-finish-v-australia.png",
+    "video_script": "video_scripts/06-new-zealand-declare-to-set-up-thrilling-finish-v-australia.txt"
   }
 ]
