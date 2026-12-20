@@ -1,56 +1,56 @@
 [
   {
-    "title": "Jordan executes three men over deadly church shooting",
+    "title": "Scratch golfer Drayton reaches third round on debut",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "20 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-scratch-golfer-drayton-reaches-third-round-on-debut.png",
+    "video_script": "video_scripts/01-scratch-golfer-drayton-reaches-third-round-on-debut.txt"
+  },
+  {
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
     "category": "World",
     "source": "BBC",
     "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-jordan-executes-three-men-over-deadly-church-shooting.png",
-    "video_script": "video_scripts/01-jordan-executes-three-men-over-deadly-church-shooting.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-c.png",
+    "video_script": "video_scripts/02-tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-c.txt"
   },
   {
-    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+    "title": "World Darts Championship schedule and results",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "20 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-world-darts-championship-schedule-and-results.png",
+    "video_script": "video_scripts/03-world-darts-championship-schedule-and-results.txt"
+  },
+  {
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "category": "World",
     "source": "BBC",
     "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-eisenkot-says-government-will-not-surrender-as-israel-protests-tu.png",
-    "video_script": "video_scripts/02-eisenkot-says-government-will-not-surrender-as-israel-protests-tu.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-fresh-strikes-on-putin-s-crimean-bridge-halt-rail-traffic-ukraine.png",
+    "video_script": "video_scripts/04-fresh-strikes-on-putin-s-crimean-bridge-halt-rail-traffic-ukraine.txt"
   },
   {
-    "title": "'Get me Foster' - Cacace targets unification bout",
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "category": "World",
+    "source": "BBC",
+    "published": "20 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-vance-calls-out-hecklers-as-he-s-booed-at-conservative-conference.png",
+    "video_script": "video_scripts/05-vance-calls-out-hecklers-as-he-s-booed-at-conservative-conference.txt"
+  },
+  {
+    "title": "Has Tribe created selection decision? SA-England player ratings",
     "category": "Sports",
     "source": "BBC",
     "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/boxing/articles/cwm2j21z0zp8o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-get-me-foster-cacace-targets-unification-bout.png",
-    "video_script": "video_scripts/03-get-me-foster-cacace-targets-unification-bout.txt"
-  },
-  {
-    "title": "Bucks fined $15m for Trent Jr salary cap breach",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-bucks-fined-15m-for-trent-jr-salary-cap-breach.png",
-    "video_script": "video_scripts/04-bucks-fined-15m-for-trent-jr-salary-cap-breach.txt"
-  },
-  {
-    "title": "Iran bans sale of GTA 6 over violence and nudity",
-    "category": "Business",
-    "source": "BBC",
-    "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-iran-bans-sale-of-gta-6-over-violence-and-nudity.png",
-    "video_script": "video_scripts/05-iran-bans-sale-of-gta-6-over-violence-and-nudity.txt"
-  },
-  {
-    "title": "New Zealand declare to set up thrilling finish v Australia",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "20 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-new-zealand-declare-to-set-up-thrilling-finish-v-australia.png",
-    "video_script": "video_scripts/06-new-zealand-declare-to-set-up-thrilling-finish-v-australia.txt"
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-has-tribe-created-selection-decision-sa-england-player-ratings.png",
+    "video_script": "video_scripts/06-has-tribe-created-selection-decision-sa-england-player-ratings.txt"
   }
 ]
