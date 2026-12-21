@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-China threatens 'measures' against US laws to restrict AI chip exports
+World Darts Championship schedule and results
 
 CATEGORY:
-Business
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-China threatens 'measures' against US laws to restrict AI chip exports
+World Darts Championship schedule and results
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"China threatens 'measures' against US laws to restrict AI chip exports"
+"World Darts Championship schedule and results"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-China threatens 'measures' against US laws to restrict AI chip exports
+World Darts Championship schedule and results
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

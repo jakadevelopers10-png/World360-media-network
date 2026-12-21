@@ -1,56 +1,56 @@
 [
   {
-    "title": "Hurdles and one-handed catches in NFL plays of the week",
+    "title": "World Darts Championship schedule and results",
     "category": "Sports",
     "source": "BBC",
     "published": "21 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/american-football/videos/crx22x1pkp9jo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-hurdles-and-one-handed-catches-in-nfl-plays-of-the-week.png",
-    "video_script": "video_scripts/01-hurdles-and-one-handed-catches-in-nfl-plays-of-the-week.txt"
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-world-darts-championship-schedule-and-results.png",
+    "video_script": "video_scripts/01-world-darts-championship-schedule-and-results.txt"
   },
   {
-    "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+    "title": "Greenland's PM says plan made in case he was seized by US",
+    "category": "World",
+    "source": "BBC",
+    "published": "21 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-greenland-s-pm-says-plan-made-in-case-he-was-seized-by-us.png",
+    "video_script": "video_scripts/02-greenland-s-pm-says-plan-made-in-case-he-was-seized-by-us.txt"
+  },
+  {
+    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+    "category": "World",
+    "source": "BBC",
+    "published": "21 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-thousands-without-power-in-northwest-us-as-winter-storm-threatens.png",
+    "video_script": "video_scripts/03-thousands-without-power-in-northwest-us-as-winter-storm-threatens.txt"
+  },
+  {
+    "title": "'She's world-class' - Greaves' stock continues to rise",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "21 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-she-s-world-class-greaves-stock-continues-to-rise.png",
+    "video_script": "video_scripts/04-she-s-world-class-greaves-stock-continues-to-rise.txt"
+  },
+  {
+    "title": "China vows measures against US laws to restrict AI chip exports",
     "category": "Business",
     "source": "BBC",
     "published": "21 Dec 2026",
     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-china-threatens-measures-against-us-laws-to-restrict-ai-chip-expo.png",
-    "video_script": "video_scripts/02-china-threatens-measures-against-us-laws-to-restrict-ai-chip-expo.txt"
+    "graphic": "news_graphics/05-china-vows-measures-against-us-laws-to-restrict-ai-chip-exports.png",
+    "video_script": "video_scripts/05-china-vows-measures-against-us-laws-to-restrict-ai-chip-exports.txt"
   },
   {
-    "title": "Racist abuse of Cabango 'enraged' Wales boss Bellamy",
+    "title": "Stokes named Kolkata Knight Riders captain",
     "category": "Sports",
     "source": "BBC",
     "published": "21 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6jddk88en0ko?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-racist-abuse-of-cabango-enraged-wales-boss-bellamy.png",
-    "video_script": "video_scripts/03-racist-abuse-of-cabango-enraged-wales-boss-bellamy.txt"
-  },
-  {
-    "title": "South East Water shareholders exploring possible sale",
-    "category": "Business",
-    "source": "BBC",
-    "published": "21 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-south-east-water-shareholders-exploring-possible-sale.png",
-    "video_script": "video_scripts/04-south-east-water-shareholders-exploring-possible-sale.txt"
-  },
-  {
-    "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "21 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-tottenham-agree-to-sell-richarlison-to-trabzonspor.png",
-    "video_script": "video_scripts/05-tottenham-agree-to-sell-richarlison-to-trabzonspor.txt"
-  },
-  {
-    "title": "Jersey get ODI status & move closer to World Cup",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "21 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-jersey-get-odi-status-move-closer-to-world-cup.png",
-    "video_script": "video_scripts/06-jersey-get-odi-status-move-closer-to-world-cup.txt"
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-stokes-named-kolkata-knight-riders-captain.png",
+    "video_script": "video_scripts/06-stokes-named-kolkata-knight-riders-captain.txt"
   }
 ]
