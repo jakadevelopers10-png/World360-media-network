@@ -4,16 +4,16 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Stokes named Kolkata Knight Riders captain
+US passes bill to ban prediction market bets on death and war
 
 CATEGORY:
-Sports
+Business
 
 SOURCE:
 BBC
 
 PUBLISHED:
-21 Dec 2026
+22 Dec 2026
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Stokes named Kolkata Knight Riders captain
+US passes bill to ban prediction market bets on death and war
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Stokes named Kolkata Knight Riders captain"
+"US passes bill to ban prediction market bets on death and war"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Stokes named Kolkata Knight Riders captain
+US passes bill to ban prediction market bets on death and war
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss
 
 ========================================
 
