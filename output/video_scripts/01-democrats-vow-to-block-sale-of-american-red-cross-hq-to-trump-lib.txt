@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-US Congress passes AI chip export restrictions in wake of Nvidia scandal
+Democrats vow to block sale of American Red Cross HQ to Trump library foundation
 
 CATEGORY:
-Business
+World
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-US Congress passes AI chip export restrictions in wake of Nvidia scandal
+Democrats vow to block sale of American Red Cross HQ to Trump library foundation
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+"Democrats vow to block sale of American Red Cross HQ to Trump library foundation"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-US Congress passes AI chip export restrictions in wake of Nvidia scandal
+Democrats vow to block sale of American Red Cross HQ to Trump library foundation
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss
 
 ========================================
 
