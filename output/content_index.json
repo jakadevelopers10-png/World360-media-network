@@ -9,48 +9,48 @@
     "video_script": "video_scripts/01-us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-.txt"
   },
   {
-    "title": "'I used to dread Christmas' - an athlete's experience of festive challenges",
+    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+    "category": "Africa",
+    "source": "BBC",
+    "published": "22 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-nigeria-shuts-border-crossings-after-influx-of-arabs-expelled-fro.png",
+    "video_script": "video_scripts/02-nigeria-shuts-border-crossings-after-influx-of-arabs-expelled-fro.txt"
+  },
+  {
+    "title": "Injured Lawlor can be 'better than before'",
     "category": "Sports",
     "source": "BBC",
     "published": "22 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-i-used-to-dread-christmas-an-athlete-s-experience-of-festive-chal.png",
-    "video_script": "video_scripts/02-i-used-to-dread-christmas-an-athlete-s-experience-of-festive-chal.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm6225xwgew3o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-injured-lawlor-can-be-better-than-before.png",
+    "video_script": "video_scripts/03-injured-lawlor-can-be-better-than-before.txt"
   },
   {
-    "title": "Families to miss out on free Christmas holiday clubs",
-    "category": "Business",
+    "title": "Patriots beat Chiefs after dramatic late touchdown",
+    "category": "Sports",
     "source": "BBC",
     "published": "22 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-families-to-miss-out-on-free-christmas-holiday-clubs.png",
-    "video_script": "video_scripts/03-families-to-miss-out-on-free-christmas-holiday-clubs.txt"
+    "url": "https://www.bbc.co.uk/sport/american-football/videos/cwp995ymzlv9o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-patriots-beat-chiefs-after-dramatic-late-touchdown.png",
+    "video_script": "video_scripts/04-patriots-beat-chiefs-after-dramatic-late-touchdown.txt"
   },
   {
-    "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-    "category": "World",
+    "title": "With Smith set to return, what are England's options?",
+    "category": "Sports",
     "source": "BBC",
     "published": "22 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-hundreds-of-thousands-lose-power-in-us-as-winter-storm-threatens-.png",
-    "video_script": "video_scripts/04-hundreds-of-thousands-lose-power-in-us-as-winter-storm-threatens-.txt"
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-with-smith-set-to-return-what-are-england-s-options.png",
+    "video_script": "video_scripts/05-with-smith-set-to-return-what-are-england-s-options.txt"
   },
   {
-    "title": "US passes bill to ban prediction market bets on death and war",
-    "category": "Business",
+    "title": "Man City appeal hearing concludes - this is what happens now",
+    "category": "Sports",
     "source": "BBC",
     "published": "22 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-us-passes-bill-to-ban-prediction-market-bets-on-death-and-war.png",
-    "video_script": "video_scripts/05-us-passes-bill-to-ban-prediction-market-bets-on-death-and-war.txt"
-  },
-  {
-    "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-    "category": "Business",
-    "source": "BBC",
-    "published": "22 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-i-even-got-into-his-van-how-i-spotted-the-signs-of-a-scam-before-.png",
-    "video_script": "video_scripts/06-i-even-got-into-his-van-how-i-spotted-the-signs-of-a-scam-before-.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-man-city-appeal-hearing-concludes-this-is-what-happens-now.png",
+    "video_script": "video_scripts/06-man-city-appeal-hearing-concludes-this-is-what-happens-now.txt"
   }
 ]
