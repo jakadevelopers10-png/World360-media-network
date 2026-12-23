@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Trump confirms deal to sell historic property near White House to his library foundation
+Palmer's mansion burgled during Chelsea match
 
 CATEGORY:
-World
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Trump confirms deal to sell historic property near White House to his library foundation
+Palmer's mansion burgled during Chelsea match
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Trump confirms deal to sell historic property near White House to his library foundation"
+"Palmer's mansion burgled during Chelsea match"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Trump confirms deal to sell historic property near White House to his library foundation
+Palmer's mansion burgled during Chelsea match
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss
 
 ========================================
 

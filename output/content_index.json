@@ -1,56 +1,56 @@
 [
   {
-    "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
-    "category": "Sports",
+    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "category": "World",
     "source": "BBC",
     "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-mcinnes-pretty-sure-of-penrice-deal-hints-at-bouanani-talks.png",
-    "video_script": "video_scripts/01-mcinnes-pretty-sure-of-penrice-deal-hints-at-bouanani-talks.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-hezbollah-supporters-disrupt-beirut-airport-access-as-protests-in.png",
+    "video_script": "video_scripts/01-hezbollah-supporters-disrupt-beirut-airport-access-as-protests-in.txt"
   },
   {
-    "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "category": "World",
+    "source": "BBC",
+    "published": "23 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-finland-says-unmanned-object-shot-down-after-crossing-eastern-bor.png",
+    "video_script": "video_scripts/02-finland-says-unmanned-object-shot-down-after-crossing-eastern-bor.txt"
+  },
+  {
+    "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
     "category": "Africa",
     "source": "BBC",
     "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-kenya-declares-itself-free-of-ebola-after-42-days-with-no-new-cas.png",
-    "video_script": "video_scripts/02-kenya-declares-itself-free-of-ebola-after-42-days-with-no-new-cas.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-nigeria-blacklists-suspected-financiers-of-terror-groups-and-free.png",
+    "video_script": "video_scripts/03-nigeria-blacklists-suspected-financiers-of-terror-groups-and-free.txt"
   },
   {
-    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
     "category": "World",
     "source": "BBC",
     "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-no-immediate-plan-for-further-military-action-in-iran-says-trump-.png",
-    "video_script": "video_scripts/03-no-immediate-plan-for-further-military-action-in-iran-says-trump-.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-hollywood-remembers-extraordinary-clint-eastwood-after-death-aged.png",
+    "video_script": "video_scripts/04-hollywood-remembers-extraordinary-clint-eastwood-after-death-aged.txt"
   },
   {
-    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-    "category": "World",
+    "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+    "category": "Sports",
     "source": "BBC",
     "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-trump-confirms-deal-to-sell-historic-property-near-white-house-to.png",
-    "video_script": "video_scripts/04-trump-confirms-deal-to-sell-historic-property-near-white-house-to.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-arsenal-must-minimise-risk-to-saka-arteta.png",
+    "video_script": "video_scripts/05-arsenal-must-minimise-risk-to-saka-arteta.txt"
   },
   {
-    "title": "Pet owners given more information on vet costs as reforms kick in",
-    "category": "Business",
+    "title": "Palmer's mansion burgled during Chelsea match",
+    "category": "Sports",
     "source": "BBC",
     "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-pet-owners-given-more-information-on-vet-costs-as-reforms-kick-in.png",
-    "video_script": "video_scripts/05-pet-owners-given-more-information-on-vet-costs-as-reforms-kick-in.txt"
-  },
-  {
-    "title": "Dozens killed in second deadly mudslide in Peru in a week",
-    "category": "World",
-    "source": "BBC",
-    "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-dozens-killed-in-second-deadly-mudslide-in-peru-in-a-week.png",
-    "video_script": "video_scripts/06-dozens-killed-in-second-deadly-mudslide-in-peru-in-a-week.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-palmer-s-mansion-burgled-during-chelsea-match.png",
+    "video_script": "video_scripts/06-palmer-s-mansion-burgled-during-chelsea-match.txt"
   }
 ]
