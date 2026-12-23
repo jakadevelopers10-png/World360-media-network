@@ -1,21 +1,21 @@
 [
   {
-    "title": "'What happened to us can happen today' - Man Utd's relegation warning",
+    "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
     "category": "Sports",
     "source": "BBC",
     "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-what-happened-to-us-can-happen-today-man-utd-s-relegation-warning.png",
-    "video_script": "video_scripts/01-what-happened-to-us-can-happen-today-man-utd-s-relegation-warning.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-mcinnes-pretty-sure-of-penrice-deal-hints-at-bouanani-talks.png",
+    "video_script": "video_scripts/01-mcinnes-pretty-sure-of-penrice-deal-hints-at-bouanani-talks.txt"
   },
   {
-    "title": "Freeman floating after GB basketball debut",
-    "category": "Sports",
+    "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+    "category": "Africa",
     "source": "BBC",
     "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/basketball/articles/c6q8lp18kly4o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-freeman-floating-after-gb-basketball-debut.png",
-    "video_script": "video_scripts/02-freeman-floating-after-gb-basketball-debut.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-kenya-declares-itself-free-of-ebola-after-42-days-with-no-new-cas.png",
+    "video_script": "video_scripts/02-kenya-declares-itself-free-of-ebola-after-42-days-with-no-new-cas.txt"
   },
   {
     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -27,30 +27,30 @@
     "video_script": "video_scripts/03-no-immediate-plan-for-further-military-action-in-iran-says-trump-.txt"
   },
   {
-    "title": "Cost of living squeeze hitting foodbank donations",
-    "category": "Business",
-    "source": "BBC",
-    "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-cost-of-living-squeeze-hitting-foodbank-donations.png",
-    "video_script": "video_scripts/04-cost-of-living-squeeze-hitting-foodbank-donations.txt"
-  },
-  {
-    "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
     "category": "World",
     "source": "BBC",
     "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-russian-air-strikes-kill-at-least-seven-in-ukraine-on-eve-of-chri.png",
-    "video_script": "video_scripts/05-russian-air-strikes-kill-at-least-seven-in-ukraine-on-eve-of-chri.txt"
+    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-trump-confirms-deal-to-sell-historic-property-near-white-house-to.png",
+    "video_script": "video_scripts/04-trump-confirms-deal-to-sell-historic-property-near-white-house-to.txt"
   },
   {
-    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+    "title": "Pet owners given more information on vet costs as reforms kick in",
     "category": "Business",
     "source": "BBC",
     "published": "23 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-dunesday-lifts-hollywood-box-office-past-10bn-for-first-time-sinc.png",
-    "video_script": "video_scripts/06-dunesday-lifts-hollywood-box-office-past-10bn-for-first-time-sinc.txt"
+    "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-pet-owners-given-more-information-on-vet-costs-as-reforms-kick-in.png",
+    "video_script": "video_scripts/05-pet-owners-given-more-information-on-vet-costs-as-reforms-kick-in.txt"
+  },
+  {
+    "title": "Dozens killed in second deadly mudslide in Peru in a week",
+    "category": "World",
+    "source": "BBC",
+    "published": "23 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-dozens-killed-in-second-deadly-mudslide-in-peru-in-a-week.png",
+    "video_script": "video_scripts/06-dozens-killed-in-second-deadly-mudslide-in-peru-in-a-week.txt"
   }
 ]
