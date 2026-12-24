@@ -1,56 +1,56 @@
 [
   {
-    "title": "Australian mainland set for first white Christmas in 20 years",
-    "category": "World",
-    "source": "BBC",
-    "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-australian-mainland-set-for-first-white-christmas-in-20-years.png",
-    "video_script": "video_scripts/01-australian-mainland-set-for-first-white-christmas-in-20-years.txt"
-  },
-  {
-    "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
     "category": "Business",
     "source": "BBC",
     "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-tobacco-giant-imperial-brands-set-to-leave-london-in-30bn-takeove.png",
-    "video_script": "video_scripts/02-tobacco-giant-imperial-brands-set-to-leave-london-in-30bn-takeove.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-sale-of-meta-smart-glasses-banned-in-netherlands.png",
+    "video_script": "video_scripts/01-sale-of-meta-smart-glasses-banned-in-netherlands.txt"
   },
   {
-    "title": "Four big derbies in Irish Premiership on Boxing Day",
+    "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
     "category": "Sports",
     "source": "BBC",
     "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/articles/cwkggn4emn4ko?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-four-big-derbies-in-irish-premiership-on-boxing-day.png",
-    "video_script": "video_scripts/03-four-big-derbies-in-irish-premiership-on-boxing-day.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-four-years-of-highs-and-lows-richarlison-leaves-spurs-in-10m-deal.png",
+    "video_script": "video_scripts/02-four-years-of-highs-and-lows-richarlison-leaves-spurs-in-10m-deal.txt"
   },
   {
-    "title": "'In the dark ages' - or is rugby finally letting stars shine?",
+    "title": "Why talk of US military action against Cuba is growing",
+    "category": "World",
+    "source": "BBC",
+    "published": "24 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-why-talk-of-us-military-action-against-cuba-is-growing.png",
+    "video_script": "video_scripts/03-why-talk-of-us-military-action-against-cuba-is-growing.txt"
+  },
+  {
+    "title": "Is Barrett the biggest signing in Prem history?",
     "category": "Sports",
     "source": "BBC",
     "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-in-the-dark-ages-or-is-rugby-finally-letting-stars-shine.png",
-    "video_script": "video_scripts/04-in-the-dark-ages-or-is-rugby-finally-letting-stars-shine.txt"
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-is-barrett-the-biggest-signing-in-prem-history.png",
+    "video_script": "video_scripts/04-is-barrett-the-biggest-signing-in-prem-history.txt"
   },
   {
-    "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-    "category": "World",
+    "title": "Council seeks to reassure people over bank details request",
+    "category": "Business",
     "source": "BBC",
     "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-a-stormy-christmas-eve-and-more-travel-disruption-ahead-for-milli.png",
-    "video_script": "video_scripts/05-a-stormy-christmas-eve-and-more-travel-disruption-ahead-for-milli.txt"
+    "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-council-seeks-to-reassure-people-over-bank-details-request.png",
+    "video_script": "video_scripts/05-council-seeks-to-reassure-people-over-bank-details-request.txt"
   },
   {
-    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-    "category": "World",
+    "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+    "category": "Sports",
     "source": "BBC",
     "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-ukraine-and-european-allies-call-for-48-hour-truce-to-extend-into.png",
-    "video_script": "video_scripts/06-ukraine-and-european-allies-call-for-48-hour-truce-to-extend-into.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-buoyant-boro-moylan-morrison-excel-parkin-s-half-term-championshi.png",
+    "video_script": "video_scripts/06-buoyant-boro-moylan-morrison-excel-parkin-s-half-term-championshi.txt"
   }
 ]

@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-'In the dark ages' - or is rugby finally letting stars shine?
+Sale of Meta smart glasses banned in Netherlands
 
 CATEGORY:
-Sports
+Business
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-'In the dark ages' - or is rugby finally letting stars shine?
+Sale of Meta smart glasses banned in Netherlands
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"'In the dark ages' - or is rugby finally letting stars shine?"
+"Sale of Meta smart glasses banned in Netherlands"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-'In the dark ages' - or is rugby finally letting stars shine?
+Sale of Meta smart glasses banned in Netherlands
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Four big derbies in Irish Premiership on Boxing Day
+Council seeks to reassure people over bank details request
 
 CATEGORY:
-Sports
+Business
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Four big derbies in Irish Premiership on Boxing Day
+Council seeks to reassure people over bank details request
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Four big derbies in Irish Premiership on Boxing Day"
+"Council seeks to reassure people over bank details request"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Four big derbies in Irish Premiership on Boxing Day
+Council seeks to reassure people over bank details request
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/articles/cwkggn4emn4ko?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
