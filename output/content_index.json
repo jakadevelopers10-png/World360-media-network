@@ -1,56 +1,56 @@
 [
   {
-    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "title": "Australian mainland set for first white Christmas in 20 years",
     "category": "World",
     "source": "BBC",
     "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-two-day-christmas-ceasefire-between-ukraine-and-russia-in-force-a.png",
-    "video_script": "video_scripts/01-two-day-christmas-ceasefire-between-ukraine-and-russia-in-force-a.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-australian-mainland-set-for-first-white-christmas-in-20-years.png",
+    "video_script": "video_scripts/01-australian-mainland-set-for-first-white-christmas-in-20-years.txt"
   },
   {
-    "title": "Take on BBC Sport's Christmas crossword",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-take-on-bbc-sport-s-christmas-crossword.png",
-    "video_script": "video_scripts/02-take-on-bbc-sport-s-christmas-crossword.txt"
-  },
-  {
-    "title": "Almost four out of 10 pints are short measures",
+    "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
     "category": "Business",
     "source": "BBC",
     "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-almost-four-out-of-10-pints-are-short-measures.png",
-    "video_script": "video_scripts/03-almost-four-out-of-10-pints-are-short-measures.txt"
+    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-tobacco-giant-imperial-brands-set-to-leave-london-in-30bn-takeove.png",
+    "video_script": "video_scripts/02-tobacco-giant-imperial-brands-set-to-leave-london-in-30bn-takeove.txt"
   },
   {
-    "title": "Record numbers juggling two jobs, university says",
-    "category": "Business",
-    "source": "BBC",
-    "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-record-numbers-juggling-two-jobs-university-says.png",
-    "video_script": "video_scripts/04-record-numbers-juggling-two-jobs-university-says.txt"
-  },
-  {
-    "title": "Who am I? Plus today's other quizzes",
+    "title": "Four big derbies in Irish Premiership on Boxing Day",
     "category": "Sports",
     "source": "BBC",
     "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-who-am-i-plus-today-s-other-quizzes.png",
-    "video_script": "video_scripts/05-who-am-i-plus-today-s-other-quizzes.txt"
+    "url": "https://www.bbc.co.uk/sport/articles/cwkggn4emn4ko?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-four-big-derbies-in-irish-premiership-on-boxing-day.png",
+    "video_script": "video_scripts/03-four-big-derbies-in-irish-premiership-on-boxing-day.txt"
   },
   {
-    "title": "Premier League cult heroes - tell us your stories",
+    "title": "'In the dark ages' - or is rugby finally letting stars shine?",
     "category": "Sports",
     "source": "BBC",
     "published": "24 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-premier-league-cult-heroes-tell-us-your-stories.png",
-    "video_script": "video_scripts/06-premier-league-cult-heroes-tell-us-your-stories.txt"
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-in-the-dark-ages-or-is-rugby-finally-letting-stars-shine.png",
+    "video_script": "video_scripts/04-in-the-dark-ages-or-is-rugby-finally-letting-stars-shine.txt"
+  },
+  {
+    "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+    "category": "World",
+    "source": "BBC",
+    "published": "24 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-a-stormy-christmas-eve-and-more-travel-disruption-ahead-for-milli.png",
+    "video_script": "video_scripts/05-a-stormy-christmas-eve-and-more-travel-disruption-ahead-for-milli.txt"
+  },
+  {
+    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+    "category": "World",
+    "source": "BBC",
+    "published": "24 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-ukraine-and-european-allies-call-for-48-hour-truce-to-extend-into.png",
+    "video_script": "video_scripts/06-ukraine-and-european-allies-call-for-48-hour-truce-to-extend-into.txt"
   }
 ]
