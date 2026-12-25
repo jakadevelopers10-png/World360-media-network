@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-The 26 best sports photos of 2026 - and the stories behind them
+US storms leave over 200,000 without power and travel disrupted on Christmas Day
 
 CATEGORY:
-Sports
+World
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-The 26 best sports photos of 2026 - and the stories behind them
+US storms leave over 200,000 without power and travel disrupted on Christmas Day
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"The 26 best sports photos of 2026 - and the stories behind them"
+"US storms leave over 200,000 without power and travel disrupted on Christmas Day"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-The 26 best sports photos of 2026 - and the stories behind them
+US storms leave over 200,000 without power and travel disrupted on Christmas Day
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss
 
 ========================================
 

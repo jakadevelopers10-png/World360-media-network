@@ -1,56 +1,56 @@
 [
   {
-    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "category": "World",
+    "source": "BBC",
+    "published": "25 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-us-storms-leave-over-200-000-without-power-and-travel-disrupted-o.png",
+    "video_script": "video_scripts/01-us-storms-leave-over-200-000-without-power-and-travel-disrupted-o.txt"
+  },
+  {
+    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "category": "World",
+    "source": "BBC",
+    "published": "25 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-pope-leo-prays-for-children-in-ukraine-gaza-and-sudan-in-christma.png",
+    "video_script": "video_scripts/02-pope-leo-prays-for-children-in-ukraine-gaza-and-sudan-in-christma.txt"
+  },
+  {
+    "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "25 Dec 2026",
+    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+    "graphic": "news_graphics/03-first-look-a-fairy-tale-comedy-about-a-troll-a-ghost-and-a-witch.png",
+    "video_script": "video_scripts/03-first-look-a-fairy-tale-comedy-about-a-troll-a-ghost-and-a-witch.txt"
+  },
+  {
+    "title": "Why are tensions high between the US and Cuba right now?",
+    "category": "World",
+    "source": "BBC",
+    "published": "25 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-why-are-tensions-high-between-the-us-and-cuba-right-now.png",
+    "video_script": "video_scripts/04-why-are-tensions-high-between-the-us-and-cuba-right-now.txt"
+  },
+  {
+    "title": "China warns of global economic chaos over US chip law",
+    "category": "Technology",
+    "source": "BBC",
+    "published": "25 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-china-warns-of-global-economic-chaos-over-us-chip-law.png",
+    "video_script": "video_scripts/05-china-warns-of-global-economic-chaos-over-us-chip-law.txt"
+  },
+  {
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
     "category": "World",
     "source": "BBC",
     "published": "25 Dec 2026",
     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-hol.png",
-    "video_script": "video_scripts/01-pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-hol.txt"
-  },
-  {
-    "title": "Tribe out of tour after Christmas Eve eye surgery",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "25 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-tribe-out-of-tour-after-christmas-eve-eye-surgery.png",
-    "video_script": "video_scripts/02-tribe-out-of-tour-after-christmas-eve-eye-surgery.txt"
-  },
-  {
-    "title": "The 26 best sports photos of 2026 - and the stories behind them",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "25 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-the-26-best-sports-photos-of-2026-and-the-stories-behind-them.png",
-    "video_script": "video_scripts/03-the-26-best-sports-photos-of-2026-and-the-stories-behind-them.txt"
-  },
-  {
-    "title": "BBC Sport's big cricket quiz of the year",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "25 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-bbc-sport-s-big-cricket-quiz-of-the-year.png",
-    "video_script": "video_scripts/04-bbc-sport-s-big-cricket-quiz-of-the-year.txt"
-  },
-  {
-    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-    "category": "Business",
-    "source": "BBC",
-    "published": "25 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-no-turkey-and-a-dip-in-the-hot-tub-living-off-grid-over-the-festi.png",
-    "video_script": "video_scripts/05-no-turkey-and-a-dip-in-the-hot-tub-living-off-grid-over-the-festi.txt"
-  },
-  {
-    "title": "What is it like to play sport on Christmas Day?",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "25 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-what-is-it-like-to-play-sport-on-christmas-day.png",
-    "video_script": "video_scripts/06-what-is-it-like-to-play-sport-on-christmas-day.txt"
+    "graphic": "news_graphics/06-russia-and-ukraine-christmas-truce-holds-but-kremlin-resists-call.png",
+    "video_script": "video_scripts/06-russia-and-ukraine-christmas-truce-holds-but-kremlin-resists-call.txt"
   }
 ]

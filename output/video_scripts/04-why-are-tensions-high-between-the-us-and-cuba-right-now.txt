@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Tribe out of tour after Christmas Eve eye surgery
+Why are tensions high between the US and Cuba right now?
 
 CATEGORY:
-Sports
+World
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Tribe out of tour after Christmas Eve eye surgery
+Why are tensions high between the US and Cuba right now?
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Tribe out of tour after Christmas Eve eye surgery"
+"Why are tensions high between the US and Cuba right now?"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Tribe out of tour after Christmas Eve eye surgery
+Why are tensions high between the US and Cuba right now?
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss
 
 ========================================
 
