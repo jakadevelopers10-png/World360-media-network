@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Christmas Eve storms bring flight chaos and flood warnings to US
+BBC Sport's big cricket quiz of the year
 
 CATEGORY:
-World
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Christmas Eve storms bring flight chaos and flood warnings to US
+BBC Sport's big cricket quiz of the year
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Christmas Eve storms bring flight chaos and flood warnings to US"
+"BBC Sport's big cricket quiz of the year"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Christmas Eve storms bring flight chaos and flood warnings to US
+BBC Sport's big cricket quiz of the year
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss
 
 ========================================
 
