@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Japan's defence minister admits communication failures in soldier's death
+South African sprinter Munyai dies aged 28
 
 CATEGORY:
-World
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Japan's defence minister admits communication failures in soldier's death
+South African sprinter Munyai dies aged 28
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Japan's defence minister admits communication failures in soldier's death"
+"South African sprinter Munyai dies aged 28"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Japan's defence minister admits communication failures in soldier's death
+South African sprinter Munyai dies aged 28
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/athletics/articles/cq988lg4rx1lo?at_medium=RSS&at_campaign=rss
 
 ========================================
 

@@ -1,56 +1,56 @@
 [
   {
-    "title": "Who am I? Plus today's other quizzes",
+    "title": "South African sprinter Munyai dies aged 28",
     "category": "Sports",
     "source": "BBC",
     "published": "26 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-who-am-i-plus-today-s-other-quizzes.png",
-    "video_script": "video_scripts/01-who-am-i-plus-today-s-other-quizzes.txt"
+    "url": "https://www.bbc.co.uk/sport/athletics/articles/cq988lg4rx1lo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-south-african-sprinter-munyai-dies-aged-28.png",
+    "video_script": "video_scripts/01-south-african-sprinter-munyai-dies-aged-28.txt"
   },
   {
-    "title": "The reasons behind Liverpool's curious running stats",
+    "title": "Bears seal play-off spot as Bills close in on AFC top seed",
     "category": "Sports",
     "source": "BBC",
     "published": "26 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-the-reasons-behind-liverpool-s-curious-running-stats.png",
-    "video_script": "video_scripts/02-the-reasons-behind-liverpool-s-curious-running-stats.txt"
+    "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-bears-seal-play-off-spot-as-bills-close-in-on-afc-top-seed.png",
+    "video_script": "video_scripts/02-bears-seal-play-off-spot-as-bills-close-in-on-afc-top-seed.txt"
   },
   {
-    "title": "Unlicensed betting sponsors to be banned from Premier League",
-    "category": "Sports",
+    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "category": "Business",
     "source": "BBC",
     "published": "26 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-unlicensed-betting-sponsors-to-be-banned-from-premier-league.png",
-    "video_script": "video_scripts/03-unlicensed-betting-sponsors-to-be-banned-from-premier-league.txt"
+    "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-keep-the-labels-and-sell-it-straight-away-how-to-make-money-from-.png",
+    "video_script": "video_scripts/03-keep-the-labels-and-sell-it-straight-away-how-to-make-money-from-.txt"
   },
   {
-    "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-    "category": "World",
-    "source": "BBC",
-    "published": "26 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-at-least-14-elderly-killed-in-retirement-home-fire-in-southern-br.png",
-    "video_script": "video_scripts/04-at-least-14-elderly-killed-in-retirement-home-fire-in-southern-br.txt"
-  },
-  {
-    "title": "Japan's defence minister admits communication failures in soldier's death",
-    "category": "World",
-    "source": "BBC",
-    "published": "26 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-japan-s-defence-minister-admits-communication-failures-in-soldier.png",
-    "video_script": "video_scripts/05-japan-s-defence-minister-admits-communication-failures-in-soldier.txt"
-  },
-  {
-    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
     "category": "World",
     "source": "BBC",
     "published": "26 Dec 2026",
     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-russia-strikes-leave-much-of-kyiv-without-water-after-christmas-t.png",
-    "video_script": "video_scripts/06-russia-strikes-leave-much-of-kyiv-without-water-after-christmas-t.txt"
+    "graphic": "news_graphics/04-russia-resumes-strikes-across-ukraine-after-ceasefire-ends.png",
+    "video_script": "video_scripts/04-russia-resumes-strikes-across-ukraine-after-ceasefire-ends.txt"
+  },
+  {
+    "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "26 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-it-felt-like-the-backyard-lebron-and-bronny-make-father-son-histo.png",
+    "video_script": "video_scripts/05-it-felt-like-the-backyard-lebron-and-bronny-make-father-son-histo.txt"
+  },
+  {
+    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "category": "Africa",
+    "source": "BBC",
+    "published": "26 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-boko-haram-kills-56-chad-soldiers-near-niger-border-army-says.png",
+    "video_script": "video_scripts/06-boko-haram-kills-56-chad-soldiers-near-niger-border-army-says.txt"
   }
 ]
