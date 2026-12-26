@@ -4,16 +4,16 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Why are tensions high between the US and Cuba right now?
+The reasons behind Liverpool's curious running stats
 
 CATEGORY:
-World
+Sports
 
 SOURCE:
 BBC
 
 PUBLISHED:
-25 Dec 2026
+26 Dec 2026
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Why are tensions high between the US and Cuba right now?
+The reasons behind Liverpool's curious running stats
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Why are tensions high between the US and Cuba right now?"
+"The reasons behind Liverpool's curious running stats"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Why are tensions high between the US and Cuba right now?
+The reasons behind Liverpool's curious running stats
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss
 
 ========================================
 
