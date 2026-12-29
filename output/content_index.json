@@ -1,48 +1,30 @@
 [
   {
-    "title": "Man who sofa surfed for two years calls for housing action",
-    "category": "Business",
-    "source": "BBC",
-    "published": "29 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-man-who-sofa-surfed-for-two-years-calls-for-housing-action.png",
-    "video_script": "video_scripts/01-man-who-sofa-surfed-for-two-years-calls-for-housing-action.txt"
-  },
-  {
-    "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+    "title": "Pogba urges legends to stop 'killing' Man Utd in media",
     "category": "Sports",
     "source": "BBC",
     "published": "29 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-youth-exits-and-a-left-side-issue-arsenal-s-transfer-dilemmas.png",
-    "video_script": "video_scripts/02-youth-exits-and-a-left-side-issue-arsenal-s-transfer-dilemmas.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-pogba-urges-legends-to-stop-killing-man-utd-in-media.png",
+    "video_script": "video_scripts/01-pogba-urges-legends-to-stop-killing-man-utd-in-media.txt"
   },
   {
-    "title": "Who am I? Plus today's other quizzes",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "29 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-who-am-i-plus-today-s-other-quizzes.png",
-    "video_script": "video_scripts/03-who-am-i-plus-today-s-other-quizzes.txt"
-  },
-  {
-    "title": "Cost of living increases raise debt concerns",
+    "title": "Discounter retailer Poundstretcher on brink of administration",
     "category": "Business",
     "source": "BBC",
     "published": "29 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-cost-of-living-increases-raise-debt-concerns.png",
-    "video_script": "video_scripts/04-cost-of-living-increases-raise-debt-concerns.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-discounter-retailer-poundstretcher-on-brink-of-administration.png",
+    "video_script": "video_scripts/02-discounter-retailer-poundstretcher-on-brink-of-administration.txt"
   },
   {
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "category": "World",
+    "title": "Lions hold off late Giants surge for 17-10 victory",
+    "category": "Sports",
     "source": "BBC",
     "published": "29 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-why-has-the-us-struck-cuba-and-what-do-we-know-so-far.png",
-    "video_script": "video_scripts/05-why-has-the-us-struck-cuba-and-what-do-we-know-so-far.txt"
+    "url": "https://www.bbc.co.uk/sport/american-football/videos/cw2334g7y0xko?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-lions-hold-off-late-giants-surge-for-17-10-victory.png",
+    "video_script": "video_scripts/03-lions-hold-off-late-giants-surge-for-17-10-victory.txt"
   },
   {
     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
@@ -50,7 +32,25 @@
     "source": "BBC",
     "published": "29 Dec 2026",
     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-.png",
-    "video_script": "video_scripts/06-un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-.txt"
+    "graphic": "news_graphics/04-un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-.png",
+    "video_script": "video_scripts/04-un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-.txt"
+  },
+  {
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "category": "World",
+    "source": "BBC",
+    "published": "29 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-pope-welcomes-chow-chow-puppy-max-to-vatican.png",
+    "video_script": "video_scripts/05-pope-welcomes-chow-chow-puppy-max-to-vatican.txt"
+  },
+  {
+    "title": "Can NI and Republic of Ireland book Euros returns in 2027?",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "29 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/articles/cqgm30kymzvro?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-can-ni-and-republic-of-ireland-book-euros-returns-in-2027.png",
+    "video_script": "video_scripts/06-can-ni-and-republic-of-ireland-book-euros-returns-in-2027.txt"
   }
 ]
