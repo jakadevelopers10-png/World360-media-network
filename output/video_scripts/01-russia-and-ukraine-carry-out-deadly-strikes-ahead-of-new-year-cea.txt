@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Welsh sport photos of the year 2026
+Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
 
 CATEGORY:
-Sports
+World
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Welsh sport photos of the year 2026
+Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Welsh sport photos of the year 2026"
+"Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Welsh sport photos of the year 2026
+Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/articles/cmjeqe3l3x8jo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss
 
 ========================================
 

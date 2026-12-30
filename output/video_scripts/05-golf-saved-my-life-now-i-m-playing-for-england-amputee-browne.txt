@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-AI allegations against award-winning Australian writer prompt magazine to remove stories
+Golf saved my life, now I'm playing for England - amputee Browne
 
 CATEGORY:
-World
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-AI allegations against award-winning Australian writer prompt magazine to remove stories
+Golf saved my life, now I'm playing for England - amputee Browne
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"AI allegations against award-winning Australian writer prompt magazine to remove stories"
+"Golf saved my life, now I'm playing for England - amputee Browne"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-AI allegations against award-winning Australian writer prompt magazine to remove stories
+Golf saved my life, now I'm playing for England - amputee Browne
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/golf/articles/ckqx5n7epne9o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
