@@ -1,30 +1,48 @@
 [
   {
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "category": "Business",
-    "source": "BBC",
-    "published": "31 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-trump-signs-legislation-to-ban-chinese-cars-from-us-market.png",
-    "video_script": "video_scripts/01-trump-signs-legislation-to-ban-chinese-cars-from-us-market.txt"
-  },
-  {
-    "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
     "category": "World",
     "source": "BBC",
     "published": "31 Dec 2026",
     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-new-year-ceasefire-between-russia-and-ukraine-appears-to-be-holdi.png",
-    "video_script": "video_scripts/02-new-year-ceasefire-between-russia-and-ukraine-appears-to-be-holdi.txt"
+    "graphic": "news_graphics/01-russia-and-ukraine-swap-hundreds-more-prisoners-as-new-year-cease.png",
+    "video_script": "video_scripts/01-russia-and-ukraine-swap-hundreds-more-prisoners-as-new-year-cease.txt"
   },
   {
-    "title": "Former Liberia vice-president ordered back to prison over drug charges",
-    "category": "Africa",
+    "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+    "category": "World",
     "source": "BBC",
     "published": "31 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-former-liberia-vice-president-ordered-back-to-prison-over-drug-ch.png",
-    "video_script": "video_scripts/03-former-liberia-vice-president-ordered-back-to-prison-over-drug-ch.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-at-least-28-dead-and-dozens-missing-after-avalanche-buries-kashmi.png",
+    "video_script": "video_scripts/02-at-least-28-dead-and-dozens-missing-after-avalanche-buries-kashmi.txt"
+  },
+  {
+    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "category": "World",
+    "source": "BBC",
+    "published": "31 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-tour-bus-crashes-in-turkey-killing-23-and-injuring-25.png",
+    "video_script": "video_scripts/03-tour-bus-crashes-in-turkey-killing-23-and-injuring-25.txt"
+  },
+  {
+    "title": "Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "31 Dec 2026",
+    "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-swimmer-goodburn-says-mbe-for-brain-cancer-advocacy-is-bitterswee.png",
+    "video_script": "video_scripts/04-swimmer-goodburn-says-mbe-for-brain-cancer-advocacy-is-bitterswee.txt"
+  },
+  {
+    "title": "What were the most-read Scottish sport stories of 2026?",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "31 Dec 2026",
+    "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-what-were-the-most-read-scottish-sport-stories-of-2026.png",
+    "video_script": "video_scripts/05-what-were-the-most-read-scottish-sport-stories-of-2026.txt"
   },
   {
     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -32,25 +50,7 @@
     "source": "BBC",
     "published": "31 Dec 2026",
     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan.png",
-    "video_script": "video_scripts/04-al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan.txt"
-  },
-  {
-    "title": "Who am I? Plus today's other quizzes",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "31 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-who-am-i-plus-today-s-other-quizzes.png",
-    "video_script": "video_scripts/05-who-am-i-plus-today-s-other-quizzes.txt"
-  },
-  {
-    "title": "Tribe could have lost some sight in right eye without Christmas operation",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "31 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-tribe-could-have-lost-some-sight-in-right-eye-without-christmas-o.png",
-    "video_script": "video_scripts/06-tribe-could-have-lost-some-sight-in-right-eye-without-christmas-o.txt"
+    "graphic": "news_graphics/06-al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan.png",
+    "video_script": "video_scripts/06-al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan.txt"
   }
 ]

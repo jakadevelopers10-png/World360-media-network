@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Who am I? Plus today's other quizzes
+Tour bus crashes in Turkey, killing 23 and injuring 25
 
 CATEGORY:
-Sports
+World
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Who am I? Plus today's other quizzes
+Tour bus crashes in Turkey, killing 23 and injuring 25
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Who am I? Plus today's other quizzes"
+"Tour bus crashes in Turkey, killing 23 and injuring 25"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Who am I? Plus today's other quizzes
+Tour bus crashes in Turkey, killing 23 and injuring 25
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

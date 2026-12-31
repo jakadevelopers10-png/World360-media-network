@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Trump signs legislation to ban Chinese cars from US market
+What were the most-read Scottish sport stories of 2026?
 
 CATEGORY:
-Business
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Trump signs legislation to ban Chinese cars from US market
+What were the most-read Scottish sport stories of 2026?
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Trump signs legislation to ban Chinese cars from US market"
+"What were the most-read Scottish sport stories of 2026?"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Trump signs legislation to ban Chinese cars from US market
+What were the most-read Scottish sport stories of 2026?
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/articles/cxddd927jg13o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
