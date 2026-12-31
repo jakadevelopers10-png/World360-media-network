@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Al Jazeera cameraman killed in drone strike on hotel in Sudan
+Augustus returns to face Leinster - URC team news
 
 CATEGORY:
-Africa
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Al Jazeera cameraman killed in drone strike on hotel in Sudan
+Augustus returns to face Leinster - URC team news
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+"Augustus returns to face Leinster - URC team news"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Al Jazeera cameraman killed in drone strike on hotel in Sudan
+Augustus returns to face Leinster - URC team news
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/rugby-union/articles/c5744z3lxm00o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

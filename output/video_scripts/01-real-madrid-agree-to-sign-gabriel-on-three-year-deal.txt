@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Tour bus crashes in Turkey, killing 23 and injuring 25
+Real Madrid agree to sign Gabriel on three-year deal
 
 CATEGORY:
-World
+Sports
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Tour bus crashes in Turkey, killing 23 and injuring 25
+Real Madrid agree to sign Gabriel on three-year deal
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Tour bus crashes in Turkey, killing 23 and injuring 25"
+"Real Madrid agree to sign Gabriel on three-year deal"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Tour bus crashes in Turkey, killing 23 and injuring 25
+Real Madrid agree to sign Gabriel on three-year deal
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss
 
 ========================================
 
