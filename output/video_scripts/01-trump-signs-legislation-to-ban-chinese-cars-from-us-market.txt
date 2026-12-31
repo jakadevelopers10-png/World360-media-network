@@ -4,16 +4,16 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-'We'll see if I come back' - Smith's uncertain future
+Trump signs legislation to ban Chinese cars from US market
 
 CATEGORY:
-Sports
+Business
 
 SOURCE:
 BBC
 
 PUBLISHED:
-30 Dec 2026
+31 Dec 2026
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-'We'll see if I come back' - Smith's uncertain future
+Trump signs legislation to ban Chinese cars from US market
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"'We'll see if I come back' - Smith's uncertain future"
+"Trump signs legislation to ban Chinese cars from US market"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-'We'll see if I come back' - Smith's uncertain future
+Trump signs legislation to ban Chinese cars from US market
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss
 
 ========================================
 
