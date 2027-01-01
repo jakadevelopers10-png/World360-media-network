@@ -1,56 +1,56 @@
 [
   {
-    "title": "Real Madrid agree to sign Gabriel on three-year deal",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "31 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-real-madrid-agree-to-sign-gabriel-on-three-year-deal.png",
-    "video_script": "video_scripts/01-real-madrid-agree-to-sign-gabriel-on-three-year-deal.txt"
-  },
-  {
-    "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "31 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-sutton-s-predictions-v-singer-songwriter-spurs-fan-nippa.png",
-    "video_script": "video_scripts/02-sutton-s-predictions-v-singer-songwriter-spurs-fan-nippa.txt"
-  },
-  {
-    "title": "Why has the US banned Chinese cars?",
+    "title": "Why it's getting easier to end your subscriptions",
     "category": "Business",
     "source": "BBC",
-    "published": "31 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-why-has-the-us-banned-chinese-cars.png",
-    "video_script": "video_scripts/03-why-has-the-us-banned-chinese-cars.txt"
+    "published": "01 Jan 2027",
+    "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-why-it-s-getting-easier-to-end-your-subscriptions.png",
+    "video_script": "video_scripts/01-why-it-s-getting-easier-to-end-your-subscriptions.txt"
   },
   {
-    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+    "title": "Could you be entitled to a £100 energy payment?",
+    "category": "Business",
+    "source": "BBC",
+    "published": "01 Jan 2027",
+    "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-could-you-be-entitled-to-a-100-energy-payment.png",
+    "video_script": "video_scripts/02-could-you-be-entitled-to-a-100-energy-payment.txt"
+  },
+  {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "category": "Business",
+    "source": "BBC",
+    "published": "01 Jan 2027",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation.png",
+    "video_script": "video_scripts/03-trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation.txt"
+  },
+  {
+    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
     "category": "World",
     "source": "BBC",
-    "published": "31 Dec 2026",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-russia-and-ukraine-swap-hundreds-more-prisoners-as-new-year-cease.png",
-    "video_script": "video_scripts/04-russia-and-ukraine-swap-hundreds-more-prisoners-as-new-year-cease.txt"
+    "published": "01 Jan 2027",
+    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-tornado-hits-la-as-powerful-storm-upends-california-new-year-cele.png",
+    "video_script": "video_scripts/04-tornado-hits-la-as-powerful-storm-upends-california-new-year-cele.txt"
   },
   {
     "title": "California's Rose Parade postponed for first time ever over relentless storm",
     "category": "World",
     "source": "BBC",
-    "published": "31 Dec 2026",
+    "published": "01 Jan 2027",
     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
     "graphic": "news_graphics/05-california-s-rose-parade-postponed-for-first-time-ever-over-relen.png",
     "video_script": "video_scripts/05-california-s-rose-parade-postponed-for-first-time-ever-over-relen.txt"
   },
   {
-    "title": "Augustus returns to face Leinster - URC team news",
-    "category": "Sports",
+    "title": "At least 60 dead after avalanche buries Kashmir village",
+    "category": "World",
     "source": "BBC",
-    "published": "31 Dec 2026",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744z3lxm00o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-augustus-returns-to-face-leinster-urc-team-news.png",
-    "video_script": "video_scripts/06-augustus-returns-to-face-leinster-urc-team-news.txt"
+    "published": "01 Jan 2027",
+    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-at-least-60-dead-after-avalanche-buries-kashmir-village.png",
+    "video_script": "video_scripts/06-at-least-60-dead-after-avalanche-buries-kashmir-village.txt"
   }
 ]

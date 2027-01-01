@@ -4,7 +4,7 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Why has the US banned Chinese cars?
+Why it's getting easier to end your subscriptions
 
 CATEGORY:
 Business
@@ -13,7 +13,7 @@ SOURCE:
 BBC
 
 PUBLISHED:
-31 Dec 2026
+01 Jan 2027
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Why has the US banned Chinese cars?
+Why it's getting easier to end your subscriptions
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Why has the US banned Chinese cars?"
+"Why it's getting easier to end your subscriptions"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Why has the US banned Chinese cars?
+Why it's getting easier to end your subscriptions
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss
 
 ========================================
 
