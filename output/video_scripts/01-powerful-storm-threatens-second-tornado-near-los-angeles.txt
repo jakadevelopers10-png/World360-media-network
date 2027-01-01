@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Burrow & Chase inspire Bengals to win over Ravens
+Powerful storm threatens second tornado near Los Angeles
 
 CATEGORY:
-Sports
+World
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Burrow & Chase inspire Bengals to win over Ravens
+Powerful storm threatens second tornado near Los Angeles
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Burrow & Chase inspire Bengals to win over Ravens"
+"Powerful storm threatens second tornado near Los Angeles"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Burrow & Chase inspire Bengals to win over Ravens
+Powerful storm threatens second tornado near Los Angeles
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

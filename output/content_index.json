@@ -1,56 +1,56 @@
 [
   {
-    "title": "Burrow & Chase inspire Bengals to win over Ravens",
-    "category": "Sports",
+    "title": "Powerful storm threatens second tornado near Los Angeles",
+    "category": "World",
     "source": "BBC",
     "published": "01 Jan 2027",
-    "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-burrow-chase-inspire-bengals-to-win-over-ravens.png",
-    "video_script": "video_scripts/01-burrow-chase-inspire-bengals-to-win-over-ravens.txt"
+    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-powerful-storm-threatens-second-tornado-near-los-angeles.png",
+    "video_script": "video_scripts/01-powerful-storm-threatens-second-tornado-near-los-angeles.txt"
   },
   {
-    "title": "Ten storylines to follow in Irish motorsport in 2027",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "01 Jan 2027",
-    "url": "https://www.bbc.co.uk/sport/motorsport/articles/cm8xxlqkpqp9o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-ten-storylines-to-follow-in-irish-motorsport-in-2027.png",
-    "video_script": "video_scripts/02-ten-storylines-to-follow-in-irish-motorsport-in-2027.txt"
-  },
-  {
-    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
     "category": "World",
     "source": "BBC",
     "published": "01 Jan 2027",
     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say.png",
-    "video_script": "video_scripts/03-israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say.txt"
+    "graphic": "news_graphics/02-israeli-attacks-kill-18-palestinians-in-gaza-medics-and-witnesses.png",
+    "video_script": "video_scripts/02-israeli-attacks-kill-18-palestinians-in-gaza-medics-and-witnesses.txt"
   },
   {
-    "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+    "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
     "category": "Sports",
     "source": "BBC",
     "published": "01 Jan 2027",
-    "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-cheltenham-s-new-year-s-day-meet-abandoned-after-rain-and-snow.png",
-    "video_script": "video_scripts/04-cheltenham-s-new-year-s-day-meet-abandoned-after-rain-and-snow.txt"
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-superb-smith-dismantles-anderson-to-book-joyce-semi-final.png",
+    "video_script": "video_scripts/03-superb-smith-dismantles-anderson-to-book-joyce-semi-final.txt"
   },
   {
-    "title": "MVP release 'hundreds' of fighters as PFL brand dropped",
+    "title": "BBC Sport NI's A to Z guide for 2027",
     "category": "Sports",
     "source": "BBC",
     "published": "01 Jan 2027",
-    "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw622vrdng14o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-mvp-release-hundreds-of-fighters-as-pfl-brand-dropped.png",
-    "video_script": "video_scripts/05-mvp-release-hundreds-of-fighters-as-pfl-brand-dropped.txt"
+    "url": "https://www.bbc.co.uk/sport/articles/cqvgg9r349k2o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/04-bbc-sport-ni-s-a-to-z-guide-for-2027.png",
+    "video_script": "video_scripts/04-bbc-sport-ni-s-a-to-z-guide-for-2027.txt"
   },
   {
-    "title": "Energy bills rise for millions as price cap jumps by 26%",
-    "category": "Business",
+    "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+    "category": "Sports",
     "source": "BBC",
     "published": "01 Jan 2027",
-    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-energy-bills-rise-for-millions-as-price-cap-jumps-by-26.png",
-    "video_script": "video_scripts/06-energy-bills-rise-for-millions-as-price-cap-jumps-by-26.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-now-not-the-time-for-shaw-and-maguire-contract-talks-pochettino.png",
+    "video_script": "video_scripts/05-now-not-the-time-for-shaw-and-maguire-contract-talks-pochettino.txt"
+  },
+  {
+    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "category": "World",
+    "source": "BBC",
+    "published": "01 Jan 2027",
+    "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-every-step-we-take-is-a-victory-one-year-on-from-deadly-swiss-ski.png",
+    "video_script": "video_scripts/06-every-step-we-take-is-a-victory-one-year-on-from-deadly-swiss-ski.txt"
   }
 ]
