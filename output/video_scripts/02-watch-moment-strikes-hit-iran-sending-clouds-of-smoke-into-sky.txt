@@ -4,7 +4,7 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Powerful storm threatens second tornado near Los Angeles
+Watch: Moment strikes hit Iran, sending clouds of smoke into sky
 
 CATEGORY:
 World
@@ -13,7 +13,7 @@ SOURCE:
 BBC
 
 PUBLISHED:
-01 Jan 2027
+02 Jan 2027
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Powerful storm threatens second tornado near Los Angeles
+Watch: Moment strikes hit Iran, sending clouds of smoke into sky
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Powerful storm threatens second tornado near Los Angeles"
+"Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Powerful storm threatens second tornado near Los Angeles
+Watch: Moment strikes hit Iran, sending clouds of smoke into sky
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

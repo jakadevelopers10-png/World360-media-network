@@ -4,7 +4,7 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+What we know about US and Israel's latest strikes on Iran
 
 CATEGORY:
 World
@@ -13,7 +13,7 @@ SOURCE:
 BBC
 
 PUBLISHED:
-01 Jan 2027
+02 Jan 2027
 
 TARGET LENGTH:
 30–45 seconds
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+What we know about US and Israel's latest strikes on Iran
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
+"What we know about US and Israel's latest strikes on Iran"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+What we know about US and Israel's latest strikes on Iran
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss
 
 ========================================
 
