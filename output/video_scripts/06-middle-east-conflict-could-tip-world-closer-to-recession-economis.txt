@@ -4,10 +4,10 @@ YOUTUBE SHORTS VIDEO SCRIPT
 ========================================
 
 HEADLINE:
-Who am I? Plus today's other quizzes
+Middle East conflict could tip world closer to recession, economist warns
 
 CATEGORY:
-Sports
+Business
 
 SOURCE:
 BBC
@@ -29,7 +29,7 @@ NARRATION:
 
 ON-SCREEN TEXT:
 
-Who am I? Plus today's other quizzes
+Middle East conflict could tip world closer to recession, economist warns
 
 ========================================
 
@@ -38,7 +38,7 @@ SCENE 2 — THE STORY
 
 NARRATION:
 
-"Who am I? Plus today's other quizzes"
+"Middle East conflict could tip world closer to recession, economist warns"
 
 EDITORIAL CHECK:
 
@@ -67,11 +67,11 @@ updates from around the world."
 
 VIDEO CAPTION:
 
-Who am I? Plus today's other quizzes
+Middle East conflict could tip world closer to recession, economist warns
 
 SOURCE LINK:
 
-https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss
 
 ========================================
 

@@ -1,48 +1,30 @@
 [
   {
-    "title": "Raducanu helps GB win on her return from injury",
+    "title": "Benitez appointed as Ipswich boss",
     "category": "Sports",
     "source": "BBC",
     "published": "02 Jan 2027",
-    "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/01-raducanu-helps-gb-win-on-her-return-from-injury.png",
-    "video_script": "video_scripts/01-raducanu-helps-gb-win-on-her-return-from-injury.txt"
+    "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/01-benitez-appointed-as-ipswich-boss.png",
+    "video_script": "video_scripts/01-benitez-appointed-as-ipswich-boss.txt"
   },
   {
-    "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    "title": "Raducanu makes winning return in United Cup",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "02 Jan 2027",
+    "url": "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/02-raducanu-makes-winning-return-in-united-cup.png",
+    "video_script": "video_scripts/02-raducanu-makes-winning-return-in-united-cup.txt"
+  },
+  {
+    "title": "Why have the US and Israel launched fresh strikes on Iran?",
     "category": "World",
     "source": "BBC",
     "published": "02 Jan 2027",
-    "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/02-watch-moment-strikes-hit-iran-sending-clouds-of-smoke-into-sky.png",
-    "video_script": "video_scripts/02-watch-moment-strikes-hit-iran-sending-clouds-of-smoke-into-sky.txt"
-  },
-  {
-    "title": "The sidearm men - meet England's secret weapons",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "02 Jan 2027",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/03-the-sidearm-men-meet-england-s-secret-weapons.png",
-    "video_script": "video_scripts/03-the-sidearm-men-meet-england-s-secret-weapons.txt"
-  },
-  {
-    "title": "Who am I? Plus today's other quizzes",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "02 Jan 2027",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/04-who-am-i-plus-today-s-other-quizzes.png",
-    "video_script": "video_scripts/04-who-am-i-plus-today-s-other-quizzes.txt"
-  },
-  {
-    "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
-    "category": "Sports",
-    "source": "BBC",
-    "published": "02 Jan 2027",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/05-i-m-a-dreamer-fabregas-rise-from-arsenal-teenager-to-exciting-coa.png",
-    "video_script": "video_scripts/05-i-m-a-dreamer-fabregas-rise-from-arsenal-teenager-to-exciting-coa.txt"
+    "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/03-why-have-the-us-and-israel-launched-fresh-strikes-on-iran.png",
+    "video_script": "video_scripts/03-why-have-the-us-and-israel-launched-fresh-strikes-on-iran.txt"
   },
   {
     "title": "What we know about US and Israel's latest strikes on Iran",
@@ -50,7 +32,25 @@
     "source": "BBC",
     "published": "02 Jan 2027",
     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-    "graphic": "news_graphics/06-what-we-know-about-us-and-israel-s-latest-strikes-on-iran.png",
-    "video_script": "video_scripts/06-what-we-know-about-us-and-israel-s-latest-strikes-on-iran.txt"
+    "graphic": "news_graphics/04-what-we-know-about-us-and-israel-s-latest-strikes-on-iran.png",
+    "video_script": "video_scripts/04-what-we-know-about-us-and-israel-s-latest-strikes-on-iran.txt"
+  },
+  {
+    "title": "Ipswich reject Forest's bid for defender Davis",
+    "category": "Sports",
+    "source": "BBC",
+    "published": "02 Jan 2027",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/05-ipswich-reject-forest-s-bid-for-defender-davis.png",
+    "video_script": "video_scripts/05-ipswich-reject-forest-s-bid-for-defender-davis.txt"
+  },
+  {
+    "title": "Middle East conflict could tip world closer to recession, economist warns",
+    "category": "Business",
+    "source": "BBC",
+    "published": "02 Jan 2027",
+    "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+    "graphic": "news_graphics/06-middle-east-conflict-could-tip-world-closer-to-recession-economis.png",
+    "video_script": "video_scripts/06-middle-east-conflict-could-tip-world-closer-to-recession-economis.txt"
   }
 ]
